@@ -1128,7 +1128,14 @@
    "開き直る態度"
   ],
   "cat": "地道表达",
-  "accent": 5
+  "accent": 5,
+  "pairs": [
+   {
+    "id": 3177,
+    "register": "関連",
+    "note": "開き直るは「追い詰められて態度が変わる」事後の豁出去；ダメでもともとは「どうせ損しない」事前の割り切り"
+   }
+  ]
  },
  {
   "id": 43,
@@ -72081,6 +72088,11 @@
     "meaning": "下定决心；断了念想",
     "register": "関連",
     "note": "思い切り是副词「尽情地」；思い切る是动词「下决心／断念」，形近义不同"
+   },
+   {
+    "id": 3179,
+    "register": "関連",
+    "note": "「失敗してもともとだし、思い切ってやってみよう。」里用的就是这个形"
    }
   ]
  },
@@ -75048,5 +75060,3443 @@
    "お目にかかれてうれしく思います。"
   ],
   "cat": "敬語"
+ },
+ {
+  "id": 3177,
+  "front": "ダメでもともと",
+  "reading": "だめでもともと",
+  "meaning": "反正失败也没损失（本来就没抱希望，试了不亏）",
+  "senses": [
+   {
+    "gloss": "反正失败也没损失（本来就没抱希望，试了不亏）——「もともと」是“本来就这样”，前面接失败的结果：反正本来就没指望成，失败了也回到原点，不亏",
+    "example": "ダメでもともとだから、とりあえず応募してみようよ。",
+    "example_zh": "反正不行也没损失，先投了再说。"
+   }
+  ],
+  "collocations": [
+   "ダメでもともとで応募する",
+   "ダメもとで聞いてみる",
+   "失敗してもともと"
+  ],
+  "cat": "地道表达",
+  "pairs": [
+   {
+    "id": 3178,
+    "register": "類似"
+   },
+   {
+    "id": 3179,
+    "register": "類似"
+   },
+   {
+    "front": "ダメもと",
+    "reading": "だめもと",
+    "meaning": "反正试试看（ダメでもともと的缩略）",
+    "register": "口語",
+    "note": "口语里最常说的缩略形：ダメもとで聞いてみる／ダメもとで応募する"
+   },
+   {
+    "id": 42,
+    "register": "関連",
+    "note": "似た“豁出去”でも、開き直るは事後に態度が強硬になる方（ややネガティブ）"
+   }
+  ]
+ },
+ {
+  "id": 3178,
+  "front": "ダメでもともとだから、とりあえず応募してみようよ。",
+  "reading": "だめでもともとだから、とりあえずおうぼしてみようよ。",
+  "meaning": "反正不行也没损失，先投了再说（给自己打气）",
+  "senses": [
+   {
+    "gloss": "反正不行也没损失，先投了再说（给自己打气）——「とりあえず」先把门槛降到“先做了再说”，句尾「〜てみようよ」是拉着自己/对方一起行动的语气",
+    "example": "この求人、レベル高そう…でも、ダメでもともとだから、とりあえず応募してみようよ。",
+    "example_zh": "这个职位看着要求好高……不过反正不行也没损失，先投了再说。"
+   }
+  ],
+  "collocations": [
+   "とりあえず応募してみる",
+   "ダメもとで応募する"
+  ],
+  "cat": "地道表达",
+  "pairs": [
+   {
+    "id": 3177,
+    "register": "類似"
+   },
+   {
+    "id": 3179,
+    "register": "類似"
+   }
+  ]
+ },
+ {
+  "id": 3179,
+  "front": "失敗してもともとだし、思い切ってやってみよう。",
+  "reading": "しっぱいしてもともとだし、おもいきってやってみよう。",
+  "meaning": "失败了也没损失，干脆放手试一把",
+  "senses": [
+   {
+    "gloss": "失败了也没损失，干脆放手试一把——「〜し」把理由轻轻挂在后面（“反正…嘛”），「思い切って」是下定决心地，比3178少了观望、多了一股劲",
+    "example": "失敗してもともとだし、思い切ってやってみよう。ダメなら次があるし。",
+    "example_zh": "失败了也没损失，干脆放手试一把。不行的话还有下次嘛。"
+   }
+  ],
+  "collocations": [
+   "思い切ってやってみる",
+   "失敗してもともと"
+  ],
+  "cat": "地道表达",
+  "pairs": [
+   {
+    "id": 3177,
+    "register": "類似"
+   },
+   {
+    "id": 3178,
+    "register": "類似"
+   },
+   {
+    "id": 3010,
+    "register": "関連",
+    "note": "思い切って＝「思い切り」の活用形，下定决心地"
+   }
+  ]
+ },
+ {
+  "id": 3180,
+  "front": "〜まくる",
+  "reading": "〜まくる",
+  "meaning": "（接动词ます形词干）一个劲地猛做、做个不停（口语）",
+  "senses": [
+   {
+    "gloss": "一个劲地猛做、做个不停——强调量大、势头猛、停不下来；纯口语，正式文章和职场文书里不用",
+    "example": "週末は家で寝まくった。",
+    "example_zh": "周末在家睡了个天昏地暗。"
+   }
+  ],
+  "collocations": [
+   "食べまくる",
+   "寝まくる",
+   "働きまくる",
+   "遊びまくる",
+   "買いまくる",
+   "笑いまくる"
+  ],
+  "cat": "地道表达",
+  "pairs": [
+   {
+    "front": "まくる",
+    "reading": "まくる",
+    "meaning": "卷起（袖子、裤腿）",
+    "register": "関連",
+    "note": "同形但完全是另一个动词：袖をまくる＝挽起袖子；接尾的〜まくる是「猛做」"
+   }
+  ]
+ },
+ {
+  "id": 3181,
+  "front": "継ぐ",
+  "reading": "つぐ",
+  "meaning": "继承；接续",
+  "senses": [
+   {
+    "gloss": "继承；接续",
+    "example": "彼は父の会社を継いだ。",
+    "example_zh": "他继承了父亲的公司。"
+   }
+  ],
+  "collocations": [
+   "家業を継ぐ",
+   "後を継ぐ"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3182,
+  "front": "省く",
+  "reading": "はぶく",
+  "meaning": "省略；节省",
+  "senses": [
+   {
+    "gloss": "省略；节省",
+    "example": "説明を省いて、要点だけ話した。",
+    "example_zh": "省去说明，只讲了要点。"
+   }
+  ],
+  "collocations": [
+   "手間を省く",
+   "無駄を省く"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3183,
+  "front": "衰える",
+  "reading": "おとろえる",
+  "meaning": "衰弱；衰退",
+  "senses": [
+   {
+    "gloss": "衰弱；衰退",
+    "example": "年を取ると、体力が衰える。",
+    "example_zh": "上了年纪，体力会衰退。"
+   }
+  ],
+  "collocations": [
+   "体力が衰える",
+   "視力が衰える"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3184,
+  "front": "蓄える",
+  "reading": "たくわえる",
+  "meaning": "储存；积蓄",
+  "senses": [
+   {
+    "gloss": "储存；积蓄",
+    "example": "冬に備えて、食料を蓄える。",
+    "example_zh": "为过冬储备食物。"
+   }
+  ],
+  "collocations": [
+   "お金を蓄える",
+   "知識を蓄える"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3185,
+  "front": "備える",
+  "reading": "そなえる",
+  "meaning": "准备；防备；具备",
+  "senses": [
+   {
+    "gloss": "准备；防备；具备",
+    "example": "地震に備えて、水を準備した。",
+    "example_zh": "为防备地震，准备了水。"
+   }
+  ],
+  "collocations": [
+   "災害に備える",
+   "万一に備える"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3186,
+  "front": "俯く",
+  "reading": "うつむく",
+  "meaning": "低头；垂头",
+  "senses": [
+   {
+    "gloss": "低头；垂头",
+    "example": "彼女は恥ずかしくて俯いた。",
+    "example_zh": "她害羞地低下了头。"
+   }
+  ],
+  "collocations": [
+   "俯いて歩く"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3187,
+  "front": "削る",
+  "reading": "けずる",
+  "meaning": "削；削减",
+  "senses": [
+   {
+    "gloss": "削；削减",
+    "example": "予算を削らなければならない。",
+    "example_zh": "必须削减预算。"
+   }
+  ],
+  "collocations": [
+   "予算を削る",
+   "鉛筆を削る"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3188,
+  "front": "揃う",
+  "reading": "そろう",
+  "meaning": "齐全；聚齐；一致",
+  "senses": [
+   {
+    "gloss": "齐全；聚齐；一致",
+    "example": "全員揃ったので、出発しよう。",
+    "example_zh": "全员到齐了，出发吧。"
+   }
+  ],
+  "collocations": [
+   "全員揃う",
+   "足並みが揃う"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3189,
+  "front": "乱れる",
+  "reading": "みだれる",
+  "meaning": "混乱；紊乱；散乱",
+  "senses": [
+   {
+    "gloss": "混乱；紊乱；散乱",
+    "example": "電車のダイヤが乱れている。",
+    "example_zh": "电车时刻表乱了。"
+   }
+  ],
+  "collocations": [
+   "髪が乱れる",
+   "生活が乱れる"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3190,
+  "front": "庇う",
+  "reading": "かばう",
+  "meaning": "庇护；袒护；掩护",
+  "senses": [
+   {
+    "gloss": "庇护；袒护；掩护",
+    "example": "彼は弟を庇って、先生に怒られた。",
+    "example_zh": "他袒护弟弟，被老师批评了。"
+   }
+  ],
+  "collocations": [
+   "友達を庇う"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3191,
+  "front": "頼る",
+  "reading": "たよる",
+  "meaning": "依靠；依赖；求助",
+  "senses": [
+   {
+    "gloss": "依靠；依赖；求助",
+    "example": "困ったときは、友達を頼っていい。",
+    "example_zh": "有困难时可以依靠朋友。"
+   }
+  ],
+  "collocations": [
+   "人に頼る",
+   "親に頼る"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3192,
+  "front": "逆らう",
+  "reading": "さからう",
+  "meaning": "违背；抵抗；逆",
+  "senses": [
+   {
+    "gloss": "违背；抵抗；逆",
+    "example": "上司の意見に逆らうのは難しい。",
+    "example_zh": "很难违抗上司的意见。"
+   }
+  ],
+  "collocations": [
+   "流れに逆らう",
+   "命令に逆らう"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3193,
+  "front": "恵まれる",
+  "reading": "めぐまれる",
+  "meaning": "得天独厚；受到恩惠",
+  "senses": [
+   {
+    "gloss": "得天独厚；受到恩惠",
+    "example": "彼は才能に恵まれている。",
+    "example_zh": "他得天独厚，很有天赋。"
+   }
+  ],
+  "collocations": [
+   "天気に恵まれる",
+   "環境に恵まれる"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3194,
+  "front": "励ます",
+  "reading": "はげます",
+  "meaning": "鼓励；激励",
+  "senses": [
+   {
+    "gloss": "鼓励；激励",
+    "example": "友達を励ます言葉をかけた。",
+    "example_zh": "我说了鼓励朋友的话。"
+   }
+  ],
+  "collocations": [
+   "励ましの言葉",
+   "声をかけて励ます"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3195,
+  "front": "甘える",
+  "reading": "あまえる",
+  "meaning": "撒娇；依赖",
+  "senses": [
+   {
+    "gloss": "撒娇；依赖",
+    "example": "子供が母親に甘えている。",
+    "example_zh": "孩子在跟妈妈撒娇。"
+   }
+  ],
+  "collocations": [
+   "親に甘える",
+   "言葉に甘える"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3196,
+  "front": "呆れる",
+  "reading": "あきれる",
+  "meaning": "吃惊；愕然；惊讶",
+  "senses": [
+   {
+    "gloss": "吃惊；愕然；惊讶",
+    "example": "彼の無責任な態度に呆れた。",
+    "example_zh": "他不负责任的态度让我无语。"
+   }
+  ],
+  "collocations": [
+   "呆れて物が言えない"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3197,
+  "front": "弄る",
+  "reading": "いじる",
+  "meaning": "摆弄；玩弄；改动",
+  "senses": [
+   {
+    "gloss": "摆弄；玩弄；改动",
+    "example": "スマホを弄りながら話を聞く。",
+    "example_zh": "一边摆弄手机一边听人说话。"
+   }
+  ],
+  "collocations": [
+   "スマホを弄る",
+   "髪を弄る"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3198,
+  "front": "示す",
+  "reading": "しめす",
+  "meaning": "出示；表示；指示",
+  "senses": [
+   {
+    "gloss": "出示；表示；指示",
+    "example": "身分証を示してください。",
+    "example_zh": "请出示身份证件。"
+   }
+  ],
+  "collocations": [
+   "例を示す",
+   "関心を示す"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3199,
+  "front": "探る",
+  "reading": "さぐる",
+  "meaning": "探索；摸索；试探",
+  "senses": [
+   {
+    "gloss": "探索；摸索；试探",
+    "example": "ポケットを探って、鍵を出した。",
+    "example_zh": "摸了摸口袋，掏出了钥匙。"
+   }
+  ],
+  "collocations": [
+   "様子を探る",
+   "情報を探る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3200,
+  "front": "囁く",
+  "reading": "ささやく",
+  "meaning": "低声私语；耳语",
+  "senses": [
+   {
+    "gloss": "低声私语；耳语",
+    "example": "彼女が耳元で囁いた。",
+    "example_zh": "她在我耳边低语。"
+   }
+  ],
+  "collocations": [
+   "耳元で囁く"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3201,
+  "front": "許す",
+  "reading": "ゆるす",
+  "meaning": "允许；宽恕；容许",
+  "senses": [
+   {
+    "gloss": "允许；宽恕；容许",
+    "example": "遅刻を許してください。",
+    "example_zh": "请原谅我迟到。"
+   }
+  ],
+  "collocations": [
+   "過ちを許す",
+   "無礼を許す"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3202,
+  "front": "誓う",
+  "reading": "ちかう",
+  "meaning": "发誓；宣誓",
+  "senses": [
+   {
+    "gloss": "发誓；宣誓",
+    "example": "二度と嘘をつかないと誓った。",
+    "example_zh": "我发誓再也不说谎。"
+   }
+  ],
+  "collocations": [
+   "神に誓う",
+   "心に誓う"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3203,
+  "front": "責める",
+  "reading": "せめる",
+  "meaning": "责备；责难；催促",
+  "senses": [
+   {
+    "gloss": "责备；责难；催促",
+    "example": "自分を責めないでください。",
+    "example_zh": "请不要责备自己。"
+   }
+  ],
+  "collocations": [
+   "責任を責める",
+   "自分を責める"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3204,
+  "front": "貶す",
+  "reading": "けなす",
+  "meaning": "贬低；诋毁",
+  "senses": [
+   {
+    "gloss": "贬低；诋毁",
+    "example": "人の悪口を言って貶すのはよくない。",
+    "example_zh": "说人坏话贬低别人不好。"
+   }
+  ],
+  "collocations": [
+   "相手を貶す"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3205,
+  "front": "睨む",
+  "reading": "にらむ",
+  "meaning": "瞪眼；估计；盯上",
+  "senses": [
+   {
+    "gloss": "瞪眼；估计；盯上",
+    "example": "彼は私を睨んだ。",
+    "example_zh": "他瞪了我一眼。"
+   }
+  ],
+  "collocations": [
+   "じっと睨む",
+   "犯人だと睨む"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3206,
+  "front": "裏切る",
+  "reading": "うらぎる",
+  "meaning": "背叛；辜负",
+  "senses": [
+   {
+    "gloss": "背叛；辜负",
+    "example": "友達を裏切るようなことはしない。",
+    "example_zh": "我不会做背叛朋友的事。"
+   }
+  ],
+  "collocations": [
+   "期待を裏切る",
+   "信頼を裏切る"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3207,
+  "front": "騙す",
+  "reading": "だます",
+  "meaning": "欺骗；哄骗",
+  "senses": [
+   {
+    "gloss": "欺骗；哄骗",
+    "example": "うまい話に騙された。",
+    "example_zh": "被花言巧语骗了。"
+   }
+  ],
+  "collocations": [
+   "人を騙す",
+   "騙し取る"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3208,
+  "front": "怒鳴る",
+  "reading": "どなる",
+  "meaning": "大声呵斥；怒吼",
+  "senses": [
+   {
+    "gloss": "大声呵斥；怒吼",
+    "example": "彼は怒って怒鳴った。",
+    "example_zh": "他气得大吼起来。"
+   }
+  ],
+  "collocations": [
+   "大声で怒鳴る"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3209,
+  "front": "殴る",
+  "reading": "なぐる",
+  "meaning": "殴打",
+  "senses": [
+   {
+    "gloss": "殴打",
+    "example": "彼は相手を殴ってしまった。",
+    "example_zh": "他动手打了对方。"
+   }
+  ],
+  "collocations": [
+   "顔を殴る"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3210,
+  "front": "納める",
+  "reading": "おさめる",
+  "meaning": "缴纳；收纳；结束",
+  "senses": [
+   {
+    "gloss": "缴纳；收纳；结束",
+    "example": "税金を納める期限が近い。",
+    "example_zh": "缴税的期限快到了。"
+   }
+  ],
+  "collocations": [
+   "税金を納める",
+   "会費を納める"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3211,
+  "front": "含む",
+  "reading": "ふくむ",
+  "meaning": "包含；含有；包括",
+  "senses": [
+   {
+    "gloss": "包含；含有；包括",
+    "example": "この料金には税金が含まれている。",
+    "example_zh": "这个费用包含税金。"
+   }
+  ],
+  "collocations": [
+   "税金を含む",
+   "水分を含む"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3212,
+  "front": "努める",
+  "reading": "つとめる",
+  "meaning": "努力；尽力；致力于",
+  "senses": [
+   {
+    "gloss": "努力；尽力；致力于",
+    "example": "時間通りに終わるよう努めます。",
+    "example_zh": "我会努力按时完成。"
+   }
+  ],
+  "collocations": [
+   "改善に努める",
+   "努力を努める"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3213,
+  "front": "飽きる",
+  "reading": "あきる",
+  "meaning": "厌烦；厌倦",
+  "senses": [
+   {
+    "gloss": "厌烦；厌倦",
+    "example": "同じ食事に飽きた。",
+    "example_zh": "同样的饭吃腻了。"
+   }
+  ],
+  "collocations": [
+   "飽きっぽい",
+   "見飽きる"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3214,
+  "front": "潜る",
+  "reading": "もぐる",
+  "meaning": "潜入；钻入；潜水",
+  "senses": [
+   {
+    "gloss": "潜入；钻入；潜水",
+    "example": "彼は水に潜って魚を捕った。",
+    "example_zh": "他潜入水中抓鱼。"
+   }
+  ],
+  "collocations": [
+   "水に潜る",
+   "地下に潜る"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3215,
+  "front": "重ねる",
+  "reading": "かさねる",
+  "meaning": "堆叠；反复；重叠",
+  "senses": [
+   {
+    "gloss": "堆叠；反复；重叠",
+    "example": "経験を重ねて、上手になった。",
+    "example_zh": "积累了经验，变得熟练了。"
+   }
+  ],
+  "collocations": [
+   "経験を重ねる",
+   "努力を重ねる"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3216,
+  "front": "扱う",
+  "reading": "あつかう",
+  "meaning": "对待；处理；经营",
+  "senses": [
+   {
+    "gloss": "对待；处理；经营",
+    "example": "この店は輸入品を扱っている。",
+    "example_zh": "这家店经营进口商品。"
+   }
+  ],
+  "collocations": [
+   "丁寧に扱う",
+   "商品を扱う"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3217,
+  "front": "湿る",
+  "reading": "しめる",
+  "meaning": "潮湿；受潮",
+  "senses": [
+   {
+    "gloss": "潮湿；受潮",
+    "example": "雨で洗濯物が湿ってしまった。",
+    "example_zh": "衣服被雨淋潮了。"
+   }
+  ],
+  "collocations": [
+   "湿ったタオル"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3218,
+  "front": "叶える",
+  "reading": "かなえる",
+  "meaning": "实现（愿望）",
+  "senses": [
+   {
+    "gloss": "实现（愿望）",
+    "example": "夢を叶えるために、毎日練習している。",
+    "example_zh": "为了实现梦想，每天都在练习。"
+   }
+  ],
+  "collocations": [
+   "夢を叶える",
+   "願いを叶える"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3219,
+  "front": "冷やす",
+  "reading": "ひやす",
+  "meaning": "冷却；冰镇",
+  "senses": [
+   {
+    "gloss": "冷却；冰镇",
+    "example": "スイカを冷やして食べよう。",
+    "example_zh": "把西瓜冰镇一下再吃吧。"
+   }
+  ],
+  "collocations": [
+   "冷蔵庫で冷やす",
+   "頭を冷やす"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3220,
+  "front": "炒める",
+  "reading": "いためる",
+  "meaning": "炒",
+  "senses": [
+   {
+    "gloss": "炒",
+    "example": "野菜を強火で炒める。",
+    "example_zh": "用大火炒蔬菜。"
+   }
+  ],
+  "collocations": [
+   "野菜を炒める",
+   "炒め物"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3221,
+  "front": "薄める",
+  "reading": "うすめる",
+  "meaning": "稀释；冲淡",
+  "senses": [
+   {
+    "gloss": "稀释；冲淡",
+    "example": "スープが濃いので、水で薄めた。",
+    "example_zh": "汤太浓了，加水稀释了。"
+   }
+  ],
+  "collocations": [
+   "水で薄める",
+   "味を薄める"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3222,
+  "front": "補う",
+  "reading": "おぎなう",
+  "meaning": "补充；弥补",
+  "senses": [
+   {
+    "gloss": "补充；弥补",
+    "example": "不足分を補うために、追加で買った。",
+    "example_zh": "为了补足不够的部分，又追加买了。"
+   }
+  ],
+  "collocations": [
+   "不足を補う",
+   "栄養を補う"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3223,
+  "front": "挟む",
+  "reading": "はさむ",
+  "meaning": "夹；穿插",
+  "senses": [
+   {
+    "gloss": "夹；穿插",
+    "example": "パンを手に挟んで食べた。",
+    "example_zh": "把面包夹在手里吃。"
+   }
+  ],
+  "collocations": [
+   "間に挟む",
+   "話に挟む"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3224,
+  "front": "固まる",
+  "reading": "かたまる",
+  "meaning": "凝固；聚集；成形",
+  "senses": [
+   {
+    "gloss": "凝固；聚集；成形",
+    "example": "ゼリーが冷えて固まった。",
+    "example_zh": "果冻冷却凝固了。"
+   }
+  ],
+  "collocations": [
+   "緊張で固まる",
+   "地面が固まる"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3225,
+  "front": "眺める",
+  "reading": "ながめる",
+  "meaning": "眺望；远眺",
+  "senses": [
+   {
+    "gloss": "眺望；远眺",
+    "example": "窓から景色を眺めた。",
+    "example_zh": "从窗户眺望景色。"
+   }
+  ],
+  "collocations": [
+   "景色を眺める",
+   "海を眺める"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3226,
+  "front": "目指す",
+  "reading": "めざす",
+  "meaning": "以～为目标而努力",
+  "senses": [
+   {
+    "gloss": "以～为目标而努力",
+    "example": "優勝を目指して練習する。",
+    "example_zh": "以夺冠为目标练习。"
+   }
+  ],
+  "collocations": [
+   "合格を目指す",
+   "プロを目指す"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3227,
+  "front": "漏れる",
+  "reading": "もれる",
+  "meaning": "泄漏；遗漏；漏出",
+  "senses": [
+   {
+    "gloss": "泄漏；遗漏；漏出",
+    "example": "水道から水が漏れている。",
+    "example_zh": "水管在漏水。"
+   }
+  ],
+  "collocations": [
+   "情報が漏れる",
+   "水が漏れる"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3228,
+  "front": "目立つ",
+  "reading": "めだつ",
+  "meaning": "显眼；引人注目",
+  "senses": [
+   {
+    "gloss": "显眼；引人注目",
+    "example": "赤い服はよく目立つ。",
+    "example_zh": "红衣服很显眼。"
+   }
+  ],
+  "collocations": [
+   "目立つ存在",
+   "傷が目立つ"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3229,
+  "front": "雇う",
+  "reading": "やとう",
+  "meaning": "雇佣；聘用",
+  "senses": [
+   {
+    "gloss": "雇佣；聘用",
+    "example": "新しいスタッフを雇った。",
+    "example_zh": "雇了新员工。"
+   }
+  ],
+  "collocations": [
+   "人を雇う",
+   "アルバイトを雇う"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3230,
+  "front": "縛る",
+  "reading": "しばる",
+  "meaning": "捆绑；束缚",
+  "senses": [
+   {
+    "gloss": "捆绑；束缚",
+    "example": "荷物をひもで縛った。",
+    "example_zh": "用绳子把行李捆好。"
+   }
+  ],
+  "collocations": [
+   "ひもで縛る",
+   "ルールに縛られる"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3231,
+  "front": "狂う",
+  "reading": "くるう",
+  "meaning": "失常；错乱；偏离",
+  "senses": [
+   {
+    "gloss": "失常；错乱；偏离",
+    "example": "暑さで頭が狂いそうだ。",
+    "example_zh": "热得头都要晕了（快疯了）。"
+   }
+  ],
+  "collocations": [
+   "計画が狂う",
+   "歯車が狂う"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3232,
+  "front": "剥がす",
+  "reading": "はがす",
+  "meaning": "剥下；撕掉",
+  "senses": [
+   {
+    "gloss": "剥下；撕掉",
+    "example": "シールを剥がした。",
+    "example_zh": "把贴纸撕了下来。"
+   }
+  ],
+  "collocations": [
+   "シールを剥がす",
+   "皮を剥がす"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3233,
+  "front": "憧れる",
+  "reading": "あこがれる",
+  "meaning": "憧憬；向往",
+  "senses": [
+   {
+    "gloss": "憧憬；向往",
+    "example": "彼は海外生活に憧れている。",
+    "example_zh": "他向往海外生活。"
+   }
+  ],
+  "collocations": [
+   "憧れの人",
+   "都会に憧れる"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3234,
+  "front": "占う",
+  "reading": "うらなう",
+  "meaning": "占卜；预测",
+  "senses": [
+   {
+    "gloss": "占卜；预测",
+    "example": "占い師に将来を占ってもらった。",
+    "example_zh": "请占卜师算了算未来。"
+   }
+  ],
+  "collocations": [
+   "運勢を占う"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3235,
+  "front": "傾く",
+  "reading": "かたむく",
+  "meaning": "倾斜；倾向；衰落",
+  "senses": [
+   {
+    "gloss": "倾斜；倾向；衰落",
+    "example": "地震で家が傾いた。",
+    "example_zh": "房子因地震倾斜了。"
+   }
+  ],
+  "collocations": [
+   "首を傾ける",
+   "会社が傾く"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3236,
+  "front": "支払う",
+  "reading": "しはらう",
+  "meaning": "支付；付款",
+  "senses": [
+   {
+    "gloss": "支付；付款",
+    "example": "カードで支払います。",
+    "example_zh": "我用卡支付。"
+   }
+  ],
+  "collocations": [
+   "料金を支払う",
+   "支払い方法"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3237,
+  "front": "買い換える",
+  "reading": "かいかえる",
+  "meaning": "换新；置换购买",
+  "senses": [
+   {
+    "gloss": "换新；置换购买",
+    "example": "古いパソコンを買い換えた。",
+    "example_zh": "把旧电脑换新了。"
+   }
+  ],
+  "collocations": [
+   "車を買い換える"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3238,
+  "front": "売り出す",
+  "reading": "うりだす",
+  "meaning": "上市；推出；（大）甩卖",
+  "senses": [
+   {
+    "gloss": "上市；推出；（大）甩卖",
+    "example": "新商品が売り出された。",
+    "example_zh": "新商品上市了。"
+   }
+  ],
+  "collocations": [
+   "新製品を売り出す"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3239,
+  "front": "呼び止める",
+  "reading": "よびとめる",
+  "meaning": "叫住",
+  "senses": [
+   {
+    "gloss": "叫住",
+    "example": "駅で友達に呼び止められた。",
+    "example_zh": "在车站被朋友叫住了。"
+   }
+  ],
+  "collocations": [
+   "声をかけて呼び止める"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3240,
+  "front": "結びつく",
+  "reading": "むすびつく",
+  "meaning": "相连；关联；结合",
+  "senses": [
+   {
+    "gloss": "相连；关联；结合",
+    "example": "努力は必ず結果に結びつく。",
+    "example_zh": "努力一定会结出成果。"
+   }
+  ],
+  "collocations": [
+   "成果に結びつく",
+   "結びつきが強い"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3241,
+  "front": "察する",
+  "reading": "さっする",
+  "meaning": "体察；揣测",
+  "senses": [
+   {
+    "gloss": "体察；揣测",
+    "example": "相手の気持ちを察するのは大事だ。",
+    "example_zh": "体察对方的心情很重要。"
+   }
+  ],
+  "collocations": [
+   "気持ちを察する",
+   "察しがつく"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3242,
+  "front": "接する",
+  "reading": "せっする",
+  "meaning": "接触；接待；接壤",
+  "senses": [
+   {
+    "gloss": "接触；接待；接壤",
+    "example": "お客様に丁寧に接する。",
+    "example_zh": "礼貌地接待顾客。"
+   }
+  ],
+  "collocations": [
+   "人に接する",
+   "海に接する"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3243,
+  "front": "栽培",
+  "reading": "さいばい",
+  "meaning": "栽培；种植",
+  "senses": [
+   {
+    "gloss": "栽培；种植",
+    "example": "トマトを栽培している。",
+    "example_zh": "在种西红柿。"
+   }
+  ],
+  "collocations": [
+   "野菜の栽培",
+   "栽培方法"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3244,
+  "front": "規模",
+  "reading": "きぼ",
+  "meaning": "规模",
+  "senses": [
+   {
+    "gloss": "规模",
+    "example": "大規模なイベントが開かれる。",
+    "example_zh": "将举办大规模活动。"
+   }
+  ],
+  "collocations": [
+   "大規模",
+   "規模が大きい"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3245,
+  "front": "試着",
+  "reading": "しちゃく",
+  "meaning": "试穿",
+  "senses": [
+   {
+    "gloss": "试穿",
+    "example": "この服を試着してもいいですか。",
+    "example_zh": "这件衣服可以试穿吗？"
+   }
+  ],
+  "collocations": [
+   "試着室",
+   "試着する"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3246,
+  "front": "調節",
+  "reading": "ちょうせつ",
+  "meaning": "调节；调整",
+  "senses": [
+   {
+    "gloss": "调节；调整",
+    "example": "エアコンの温度を調節した。",
+    "example_zh": "调节了空调温度。"
+   }
+  ],
+  "collocations": [
+   "温度調節",
+   "量を調節する"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3247,
+  "front": "続出",
+  "reading": "ぞくしゅつ",
+  "meaning": "接连不断出现",
+  "senses": [
+   {
+    "gloss": "接连不断出现",
+    "example": "トラブルが続出している。",
+    "example_zh": "麻烦接连不断地出现。"
+   }
+  ],
+  "collocations": [
+   "問題が続出する"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3248,
+  "front": "隣",
+  "reading": "となり",
+  "meaning": "旁边；邻居",
+  "senses": [
+   {
+    "gloss": "旁边；邻居",
+    "example": "隣の部屋から音が聞こえる。",
+    "example_zh": "能听到隔壁房间的声音。"
+   }
+  ],
+  "collocations": [
+   "隣の人",
+   "隣同士"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3249,
+  "front": "躾",
+  "reading": "しつけ",
+  "meaning": "教养；管教",
+  "senses": [
+   {
+    "gloss": "教养；管教",
+    "example": "この子は躾がいい。",
+    "example_zh": "这孩子教养很好。"
+   }
+  ],
+  "collocations": [
+   "躾が厳しい",
+   "躾ける"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3250,
+  "front": "細工",
+  "reading": "さいく",
+  "meaning": "工艺；雕琢；花招",
+  "senses": [
+   {
+    "gloss": "工艺；雕琢；花招",
+    "example": "細工が細かい置物だ。",
+    "example_zh": "这是工艺精细的摆件。"
+   }
+  ],
+  "collocations": [
+   "細工をする",
+   "細かい細工"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3251,
+  "front": "尊重",
+  "reading": "そんちょう",
+  "meaning": "尊重",
+  "senses": [
+   {
+    "gloss": "尊重",
+    "example": "相手の意見を尊重する。",
+    "example_zh": "尊重对方的意见。"
+   }
+  ],
+  "collocations": [
+   "人権を尊重する",
+   "尊重し合う"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3252,
+  "front": "納得",
+  "reading": "なっとく",
+  "meaning": "理解；信服；认可",
+  "senses": [
+   {
+    "gloss": "理解；信服；认可",
+    "example": "彼の説明に納得した。",
+    "example_zh": "他的解释让我信服了。"
+   }
+  ],
+  "collocations": [
+   "納得がいく",
+   "納得できない"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3253,
+  "front": "世代",
+  "reading": "せだい",
+  "meaning": "世代；一代人",
+  "senses": [
+   {
+    "gloss": "世代；一代人",
+    "example": "若い世代の考え方を知りたい。",
+    "example_zh": "想了解年轻一代的想法。"
+   }
+  ],
+  "collocations": [
+   "若い世代",
+   "世代交代"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3254,
+  "front": "世間",
+  "reading": "せけん",
+  "meaning": "世间；社会；世人",
+  "senses": [
+   {
+    "gloss": "世间；社会；世人",
+    "example": "世間の目は厳しい。",
+    "example_zh": "世人的眼光很严厉。"
+   }
+  ],
+  "collocations": [
+   "世間話",
+   "世間体"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3255,
+  "front": "平均",
+  "reading": "へいきん",
+  "meaning": "平均；持平",
+  "senses": [
+   {
+    "gloss": "平均；持平",
+    "example": "平均すると、一日三時間勉強している。",
+    "example_zh": "平均下来每天学习三小时。"
+   }
+  ],
+  "collocations": [
+   "平均点",
+   "平均気温"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3256,
+  "front": "合図",
+  "reading": "あいず",
+  "meaning": "信号；暗号",
+  "senses": [
+   {
+    "gloss": "信号；暗号",
+    "example": "笛の合図で試合が始まった。",
+    "example_zh": "随着哨声比赛开始了。"
+   }
+  ],
+  "collocations": [
+   "合図を送る",
+   "開始の合図"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3257,
+  "front": "臆病",
+  "reading": "おくびょう",
+  "meaning": "胆小；怯懦",
+  "senses": [
+   {
+    "gloss": "胆小；怯懦",
+    "example": "彼は臆病で、一人で寝られない。",
+    "example_zh": "他很胆小，不敢一个人睡。"
+   }
+  ],
+  "collocations": [
+   "臆病な性格"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3258,
+  "front": "幹事",
+  "reading": "かんじ",
+  "meaning": "干事；组织者",
+  "senses": [
+   {
+    "gloss": "干事；组织者",
+    "example": "飲み会の幹事を任された。",
+    "example_zh": "被委派当聚餐的组织者。"
+   }
+  ],
+  "collocations": [
+   "幹事役",
+   "幹事を務める"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3259,
+  "front": "初対面",
+  "reading": "しょたいめん",
+  "meaning": "初次见面",
+  "senses": [
+   {
+    "gloss": "初次见面",
+    "example": "初対面なのに、話が弾んだ。",
+    "example_zh": "明明初次见面，却聊得很投机。"
+   }
+  ],
+  "collocations": [
+   "初対面の人"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3260,
+  "front": "見当",
+  "reading": "けんとう",
+  "meaning": "估计；方向；头绪",
+  "senses": [
+   {
+    "gloss": "估计；方向；头绪",
+    "example": "値段の見当がつかない。",
+    "example_zh": "估不出价格来。"
+   }
+  ],
+  "collocations": [
+   "見当がつく",
+   "見当違い"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3261,
+  "front": "寄付",
+  "reading": "きふ",
+  "meaning": "捐赠；捐助",
+  "senses": [
+   {
+    "gloss": "捐赠；捐助",
+    "example": "被災地に寄付をした。",
+    "example_zh": "给灾区捐了款。"
+   }
+  ],
+  "collocations": [
+   "寄付金",
+   "寄付を集める"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3262,
+  "front": "愚痴",
+  "reading": "ぐち",
+  "meaning": "牢骚；抱怨",
+  "senses": [
+   {
+    "gloss": "牢骚；抱怨",
+    "example": "彼は仕事の愚痴ばかり言っている。",
+    "example_zh": "他老是抱怨工作。"
+   }
+  ],
+  "collocations": [
+   "愚痴をこぼす",
+   "愚痴っぽい"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3263,
+  "front": "勘定",
+  "reading": "かんじょう",
+  "meaning": "计算；结账",
+  "senses": [
+   {
+    "gloss": "计算；结账",
+    "example": "勘定をお願いします。",
+    "example_zh": "请结账。"
+   }
+  ],
+  "collocations": [
+   "勘定書",
+   "勘定が合う"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3264,
+  "front": "賛否",
+  "reading": "さんぴ",
+  "meaning": "赞成与反对",
+  "senses": [
+   {
+    "gloss": "赞成与反对",
+    "example": "賛否が分かれている。",
+    "example_zh": "赞成与反对意见不一。"
+   }
+  ],
+  "collocations": [
+   "賛否両論",
+   "賛否を問う"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3265,
+  "front": "分野",
+  "reading": "ぶんや",
+  "meaning": "领域；范围",
+  "senses": [
+   {
+    "gloss": "领域；范围",
+    "example": "彼はIT分野で働いている。",
+    "example_zh": "他在 IT 领域工作。"
+   }
+  ],
+  "collocations": [
+   "専門分野",
+   "各分野"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3266,
+  "front": "口実",
+  "reading": "こうじつ",
+  "meaning": "借口；托词",
+  "senses": [
+   {
+    "gloss": "借口；托词",
+    "example": "忙しいのを口実に、誘いを断った。",
+    "example_zh": "以忙为借口拒绝了邀请。"
+   }
+  ],
+  "collocations": [
+   "口実を作る",
+   "口実に使う"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3267,
+  "front": "運命",
+  "reading": "うんめい",
+  "meaning": "命运",
+  "senses": [
+   {
+    "gloss": "命运",
+    "example": "運命の出会いだと思う。",
+    "example_zh": "我觉得这是命运般的相遇。"
+   }
+  ],
+  "collocations": [
+   "運命を感じる",
+   "運命の人"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3268,
+  "front": "決意",
+  "reading": "けつい",
+  "meaning": "决心",
+  "senses": [
+   {
+    "gloss": "决心",
+    "example": "決意を固めて、留学した。",
+    "example_zh": "下定决心去留学了。"
+   }
+  ],
+  "collocations": [
+   "決意が固い",
+   "決意を新たにする"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3269,
+  "front": "誤解",
+  "reading": "ごかい",
+  "meaning": "误解",
+  "senses": [
+   {
+    "gloss": "误解",
+    "example": "誤解を解くために、話し合った。",
+    "example_zh": "为了消除误会，谈了一次。"
+   }
+  ],
+  "collocations": [
+   "誤解を招く",
+   "誤解を解く"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3270,
+  "front": "欠陥",
+  "reading": "けっかん",
+  "meaning": "缺陷；瑕疵",
+  "senses": [
+   {
+    "gloss": "缺陷；瑕疵",
+    "example": "この製品には欠陥がある。",
+    "example_zh": "这个产品有缺陷。"
+   }
+  ],
+  "collocations": [
+   "欠陥品",
+   "重大な欠陥"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3271,
+  "front": "行為",
+  "reading": "こうい",
+  "meaning": "行为；举动",
+  "senses": [
+   {
+    "gloss": "行为；举动",
+    "example": "その行為は法律で禁じられている。",
+    "example_zh": "那种行为被法律禁止。"
+   }
+  ],
+  "collocations": [
+   "危険な行為",
+   "行為に及ぶ"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3272,
+  "front": "活気",
+  "reading": "かっき",
+  "meaning": "活力；朝气",
+  "senses": [
+   {
+    "gloss": "活力；朝气",
+    "example": "この市場は活気がある。",
+    "example_zh": "这个市场很有活力。"
+   }
+  ],
+  "collocations": [
+   "活気にあふれる",
+   "活気づく"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3273,
+  "front": "蒸発",
+  "reading": "じょうはつ",
+  "meaning": "蒸发；失踪",
+  "senses": [
+   {
+    "gloss": "蒸发；失踪",
+    "example": "彼は突然蒸発してしまった。",
+    "example_zh": "他突然人间蒸发了。"
+   }
+  ],
+  "collocations": [
+   "蒸発する",
+   "水が蒸発する"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3274,
+  "front": "伝言",
+  "reading": "でんごん",
+  "meaning": "传话；留言",
+  "senses": [
+   {
+    "gloss": "传话；留言",
+    "example": "伝言を頼まれました。",
+    "example_zh": "被托付了传话。"
+   }
+  ],
+  "collocations": [
+   "伝言メモ",
+   "伝言を伝える"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3275,
+  "front": "間取り",
+  "reading": "まどり",
+  "meaning": "房屋布局；户型",
+  "senses": [
+   {
+    "gloss": "房屋布局；户型",
+    "example": "この部屋の間取りが気に入った。",
+    "example_zh": "我看中了这个房间的户型。"
+   }
+  ],
+  "collocations": [
+   "間取り図",
+   "2LDKの間取り"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3276,
+  "front": "柔軟",
+  "reading": "じゅうなん",
+  "meaning": "柔软；灵活",
+  "senses": [
+   {
+    "gloss": "柔软；灵活",
+    "example": "柔軟に対応してください。",
+    "example_zh": "请灵活应对。"
+   }
+  ],
+  "collocations": [
+   "柔軟な発想",
+   "柔軟性"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3277,
+  "front": "防犯",
+  "reading": "ぼうはん",
+  "meaning": "防盗；防范犯罪",
+  "senses": [
+   {
+    "gloss": "防盗；防范犯罪",
+    "example": "防犯カメラが設置された。",
+    "example_zh": "安装了防盗摄像头。"
+   }
+  ],
+  "collocations": [
+   "防犯対策",
+   "防犯ベル"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3278,
+  "front": "活躍",
+  "reading": "かつやく",
+  "meaning": "活跃；大显身手",
+  "senses": [
+   {
+    "gloss": "活跃；大显身手",
+    "example": "彼の活躍に期待している。",
+    "example_zh": "期待他的活跃表现。"
+   }
+  ],
+  "collocations": [
+   "大活躍",
+   "活躍の場"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3279,
+  "front": "出費",
+  "reading": "しゅっぴ",
+  "meaning": "开销；花费",
+  "senses": [
+   {
+    "gloss": "开销；花费",
+    "example": "今月は出費が多い。",
+    "example_zh": "这个月开销大。"
+   }
+  ],
+  "collocations": [
+   "出費がかさむ",
+   "無駄な出費"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3280,
+  "front": "相互",
+  "reading": "そうご",
+  "meaning": "相互；互相",
+  "senses": [
+   {
+    "gloss": "相互；互相",
+    "example": "相互理解が大切だ。",
+    "example_zh": "相互理解很重要。"
+   }
+  ],
+  "collocations": [
+   "相互作用",
+   "相互に助け合う"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3281,
+  "front": "評判",
+  "reading": "ひょうばん",
+  "meaning": "评价；名声；口碑",
+  "senses": [
+   {
+    "gloss": "评价；名声；口碑",
+    "example": "あの店は評判がいい。",
+    "example_zh": "那家店口碑很好。"
+   }
+  ],
+  "collocations": [
+   "評判が悪い",
+   "評判通り"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3282,
+  "front": "残高",
+  "reading": "ざんだか",
+  "meaning": "余额；结余",
+  "senses": [
+   {
+    "gloss": "余额；结余",
+    "example": "口座の残高を確認した。",
+    "example_zh": "确认了账户余额。"
+   }
+  ],
+  "collocations": [
+   "残高照会",
+   "残高不足"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3283,
+  "front": "援助",
+  "reading": "えんじょ",
+  "meaning": "援助；资助",
+  "senses": [
+   {
+    "gloss": "援助；资助",
+    "example": "被災地への援助が続いている。",
+    "example_zh": "对灾区的援助还在继续。"
+   }
+  ],
+  "collocations": [
+   "援助物資",
+   "援助を求める"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3284,
+  "front": "返済",
+  "reading": "へんさい",
+  "meaning": "偿还；还债",
+  "senses": [
+   {
+    "gloss": "偿还；还债",
+    "example": "ローンの返済が終わった。",
+    "example_zh": "贷款还完了。"
+   }
+  ],
+  "collocations": [
+   "返済期限",
+   "借金を返済する"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3285,
+  "front": "安定",
+  "reading": "あんてい",
+  "meaning": "安定；稳定",
+  "senses": [
+   {
+    "gloss": "安定；稳定",
+    "example": "収入が安定している。",
+    "example_zh": "收入很稳定。"
+   }
+  ],
+  "collocations": [
+   "安定した生活",
+   "精神の安定"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3286,
+  "front": "好物",
+  "reading": "こうぶつ",
+  "meaning": "爱吃的东西",
+  "senses": [
+   {
+    "gloss": "爱吃的东西",
+    "example": "彼の好物はカレーだ。",
+    "example_zh": "他最爱吃的是咖喱。"
+   }
+  ],
+  "collocations": [
+   "大好物",
+   "好物を食べる"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3287,
+  "front": "会計",
+  "reading": "かいけい",
+  "meaning": "会计；结账",
+  "senses": [
+   {
+    "gloss": "会计；结账",
+    "example": "会計は別々でお願いします。",
+    "example_zh": "请分开结账。"
+   }
+  ],
+  "collocations": [
+   "会計士",
+   "お会計"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3288,
+  "front": "価値",
+  "reading": "かち",
+  "meaning": "价值",
+  "senses": [
+   {
+    "gloss": "价值",
+    "example": "経験には大きな価値がある。",
+    "example_zh": "经验有很大的价值。"
+   }
+  ],
+  "collocations": [
+   "価値観",
+   "価値が高い"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3289,
+  "front": "品質",
+  "reading": "ひんしつ",
+  "meaning": "品质；质量",
+  "senses": [
+   {
+    "gloss": "品质；质量",
+    "example": "品質のいい製品を選んだ。",
+    "example_zh": "选了品质好的产品。"
+   }
+  ],
+  "collocations": [
+   "品質管理",
+   "高品質"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3290,
+  "front": "品物",
+  "reading": "しなもの",
+  "meaning": "物品；商品",
+  "senses": [
+   {
+    "gloss": "物品；商品",
+    "example": "品物を手に取って確認した。",
+    "example_zh": "把商品拿在手里确认。"
+   }
+  ],
+  "collocations": [
+   "品物が豊富",
+   "いい品物"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3291,
+  "front": "役目",
+  "reading": "やくめ",
+  "meaning": "任务；职责；作用",
+  "senses": [
+   {
+    "gloss": "任务；职责；作用",
+    "example": "それは私の役目です。",
+    "example_zh": "那是我的职责。"
+   }
+  ],
+  "collocations": [
+   "役目を果たす",
+   "大切な役目"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3292,
+  "front": "アプローチ",
+  "reading": "アプローチ",
+  "meaning": "接近；接触；方法",
+  "senses": [
+   {
+    "gloss": "接近；接触；方法",
+    "example": "別のアプローチを試してみよう。",
+    "example_zh": "试试别的方法吧。"
+   }
+  ],
+  "collocations": [
+   "アプローチ方法",
+   "アプローチする"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3293,
+  "front": "ローン",
+  "reading": "ローン",
+  "meaning": "贷款",
+  "senses": [
+   {
+    "gloss": "贷款",
+    "example": "住宅ローンを組んだ。",
+    "example_zh": "办了住房贷款。"
+   }
+  ],
+  "collocations": [
+   "ローンを組む",
+   "ローン返済"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3294,
+  "front": "コスト",
+  "reading": "コスト",
+  "meaning": "成本；费用",
+  "senses": [
+   {
+    "gloss": "成本；费用",
+    "example": "コストを下げる方法を探す。",
+    "example_zh": "寻找降低成本的方法。"
+   }
+  ],
+  "collocations": [
+   "コスト削減",
+   "低コスト"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3295,
+  "front": "リスク",
+  "reading": "リスク",
+  "meaning": "风险",
+  "senses": [
+   {
+    "gloss": "风险",
+    "example": "リスクを考えて行動する。",
+    "example_zh": "考虑风险再行动。"
+   }
+  ],
+  "collocations": [
+   "リスクが高い",
+   "リスク管理"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3296,
+  "front": "ニーズ",
+  "reading": "ニーズ",
+  "meaning": "需求；需要",
+  "senses": [
+   {
+    "gloss": "需求；需要",
+    "example": "顧客のニーズに応える。",
+    "example_zh": "满足客户的需求。"
+   }
+  ],
+  "collocations": [
+   "ニーズ調査",
+   "ニーズが高い"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3297,
+  "front": "アピール",
+  "reading": "アピール",
+  "meaning": "呼吁；吸引；诉求",
+  "senses": [
+   {
+    "gloss": "呼吁；吸引；诉求",
+    "example": "自分の強みをアピールした。",
+    "example_zh": "展示了自己的强项。"
+   }
+  ],
+  "collocations": [
+   "アピールポイント",
+   "自己アピール"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3298,
+  "front": "ブーム",
+  "reading": "ブーム",
+  "meaning": "热潮；流行",
+  "senses": [
+   {
+    "gloss": "热潮；流行",
+    "example": "今、抹茶がブームだ。",
+    "example_zh": "现在抹茶正流行。"
+   }
+  ],
+  "collocations": [
+   "ブームになる",
+   "ブームが去る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3299,
+  "front": "プライバシー",
+  "reading": "プライバシー",
+  "meaning": "隐私",
+  "senses": [
+   {
+    "gloss": "隐私",
+    "example": "プライバシーを守ることが大切だ。",
+    "example_zh": "保护隐私很重要。"
+   }
+  ],
+  "collocations": [
+   "プライバシー保護"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3300,
+  "front": "スムーズ",
+  "reading": "スムーズ",
+  "meaning": "顺利；流畅",
+  "senses": [
+   {
+    "gloss": "顺利；流畅",
+    "example": "手続きがスムーズに進んだ。",
+    "example_zh": "手续办得很顺利。"
+   }
+  ],
+  "collocations": [
+   "スムーズに進む",
+   "スムーズな対応"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3301,
+  "front": "スペース",
+  "reading": "スペース",
+  "meaning": "空间；空地",
+  "senses": [
+   {
+    "gloss": "空间；空地",
+    "example": "荷物を置くスペースがない。",
+    "example_zh": "没有放行李的空间。"
+   }
+  ],
+  "collocations": [
+   "スペースを取る",
+   "空きスペース"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3302,
+  "front": "諄い",
+  "reading": "くどい",
+  "meaning": "冗长啰嗦；腻人",
+  "senses": [
+   {
+    "gloss": "冗长啰嗦；腻人",
+    "example": "彼の話は諄くて、途中で飽きた。",
+    "example_zh": "他说话啰嗦，我中途就听腻了。"
+   }
+  ],
+  "collocations": [
+   "諄い話",
+   "諄く言う"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3303,
+  "front": "貧しい",
+  "reading": "まずしい",
+  "meaning": "贫穷；贫乏",
+  "senses": [
+   {
+    "gloss": "贫穷；贫乏",
+    "example": "貧しい生活を送っていた。",
+    "example_zh": "过着贫穷的生活。"
+   }
+  ],
+  "collocations": [
+   "貧しい家庭",
+   "心が貧しい"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3304,
+  "front": "著しい",
+  "reading": "いちじるしい",
+  "meaning": "显著；明显",
+  "senses": [
+   {
+    "gloss": "显著；明显",
+    "example": "成績が著しく伸びた。",
+    "example_zh": "成绩显著提高了。"
+   }
+  ],
+  "collocations": [
+   "著しい成長",
+   "著しく低下する"
+  ],
+  "cat": "地道表达",
+  "accent": 5
+ },
+ {
+  "id": 3305,
+  "front": "相応しい",
+  "reading": "ふさわしい",
+  "meaning": "适合；相称",
+  "senses": [
+   {
+    "gloss": "适合；相称",
+    "example": "式に相応しい服装を選んだ。",
+    "example_zh": "选了适合典礼的服装。"
+   }
+  ],
+  "collocations": [
+   "場所に相応しい",
+   "相応しくない"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3306,
+  "front": "頼もしい",
+  "reading": "たのもしい",
+  "meaning": "可靠；值得信赖",
+  "senses": [
+   {
+    "gloss": "可靠；值得信赖",
+    "example": "彼は頼もしい存在だ。",
+    "example_zh": "他是个可靠的存在。"
+   }
+  ],
+  "collocations": [
+   "頼もしい先輩",
+   "頼もしさ"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3307,
+  "front": "厚かましい",
+  "reading": "あつかましい",
+  "meaning": "厚脸皮；无耻",
+  "senses": [
+   {
+    "gloss": "厚脸皮；无耻",
+    "example": "厚かましいお願いですが、聞いてください。",
+    "example_zh": "有个不情之请，请听我说。"
+   }
+  ],
+  "collocations": [
+   "厚かましくも",
+   "厚かましい人"
+  ],
+  "cat": "地道表达",
+  "accent": 5
+ },
+ {
+  "id": 3308,
+  "front": "望ましい",
+  "reading": "のぞましい",
+  "meaning": "理想的；值得期待",
+  "senses": [
+   {
+    "gloss": "理想的；值得期待",
+    "example": "早めの対応が望ましい。",
+    "example_zh": "最好尽早处理。"
+   }
+  ],
+  "collocations": [
+   "望ましい結果",
+   "望ましくない"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3309,
+  "front": "好ましい",
+  "reading": "このましい",
+  "meaning": "令人满意；可喜",
+  "senses": [
+   {
+    "gloss": "令人满意；可喜",
+    "example": "好ましい結果が得られた。",
+    "example_zh": "得到了令人满意的结果。"
+   }
+  ],
+  "collocations": [
+   "好ましい印象",
+   "好ましくない"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3310,
+  "front": "勇ましい",
+  "reading": "いさましい",
+  "meaning": "英勇；雄壮",
+  "senses": [
+   {
+    "gloss": "英勇；雄壮",
+    "example": "勇ましい姿に感動した。",
+    "example_zh": "被他英勇的身姿感动了。"
+   }
+  ],
+  "collocations": [
+   "勇ましい声",
+   "勇ましく戦う"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3311,
+  "front": "煩わしい",
+  "reading": "わずらわしい",
+  "meaning": "麻烦；繁琐；烦人",
+  "senses": [
+   {
+    "gloss": "麻烦；繁琐；烦人",
+    "example": "手続きが煩わしくて嫌になる。",
+    "example_zh": "手续繁琐得让人烦。"
+   }
+  ],
+  "collocations": [
+   "煩わしい手続き",
+   "煩わしさ"
+  ],
+  "cat": "地道表达",
+  "accent": 5
+ },
+ {
+  "id": 3312,
+  "front": "苦しい",
+  "reading": "くるしい",
+  "meaning": "痛苦；难受；艰难",
+  "senses": [
+   {
+    "gloss": "痛苦；难受；艰难",
+    "example": "走りすぎて、息が苦しい。",
+    "example_zh": "跑过头了，喘不上气。"
+   }
+  ],
+  "collocations": [
+   "苦しい生活",
+   "苦しそうな顔"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3313,
+  "front": "険しい",
+  "reading": "けわしい",
+  "meaning": "险峻；严厉；险恶",
+  "senses": [
+   {
+    "gloss": "险峻；严厉；险恶",
+    "example": "険しい山道を登った。",
+    "example_zh": "爬上了险峻的山路。"
+   }
+  ],
+  "collocations": [
+   "険しい道",
+   "険しい表情"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3314,
+  "front": "怪しい",
+  "reading": "あやしい",
+  "meaning": "可疑；奇怪；暧昧",
+  "senses": [
+   {
+    "gloss": "可疑；奇怪；暧昧",
+    "example": "怪しいメールが届いた。",
+    "example_zh": "收到了一封可疑的邮件。"
+   }
+  ],
+  "collocations": [
+   "怪しい人",
+   "天気が怪しい"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3315,
+  "front": "賢い",
+  "reading": "かしこい",
+  "meaning": "聪明；贤明",
+  "senses": [
+   {
+    "gloss": "聪明；贤明",
+    "example": "彼は賢い選択をした。",
+    "example_zh": "他做出了明智的选择。"
+   }
+  ],
+  "collocations": [
+   "賢い子",
+   "賢いやり方"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3316,
+  "front": "爽やか",
+  "reading": "さわやか",
+  "meaning": "清爽；爽快",
+  "senses": [
+   {
+    "gloss": "清爽；爽快",
+    "example": "爽やかな風が吹いている。",
+    "example_zh": "吹着清爽的风。"
+   }
+  ],
+  "collocations": [
+   "爽やかな笑顔",
+   "爽やかな朝"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3317,
+  "front": "頑丈",
+  "reading": "がんじょう",
+  "meaning": "结实；坚固",
+  "senses": [
+   {
+    "gloss": "结实；坚固",
+    "example": "この鞄は頑丈で長持ちする。",
+    "example_zh": "这个包很结实耐用。"
+   }
+  ],
+  "collocations": [
+   "頑丈な作り",
+   "頑丈な体"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3318,
+  "front": "大まか",
+  "reading": "おおまか",
+  "meaning": "粗略；大致",
+  "senses": [
+   {
+    "gloss": "粗略；大致",
+    "example": "大まかな計画を立てた。",
+    "example_zh": "制定了大致的计划。"
+   }
+  ],
+  "collocations": [
+   "大まかに言うと",
+   "大まかな内容"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3319,
+  "front": "粗末",
+  "reading": "そまつ",
+  "meaning": "简陋；粗糙；寒酸",
+  "senses": [
+   {
+    "gloss": "简陋；粗糙；寒酸",
+    "example": "粗末な食事だったが、温かかった。",
+    "example_zh": "饭菜虽简陋，却很暖心。"
+   }
+  ],
+  "collocations": [
+   "粗末に扱う",
+   "粗末な家"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3320,
+  "front": "手頃",
+  "reading": "てごろ",
+  "meaning": "适中；合适；趁手",
+  "senses": [
+   {
+    "gloss": "适中；合适；趁手",
+    "example": "手頃な価格の店を探した。",
+    "example_zh": "找了家价格适中的店。"
+   }
+  ],
+  "collocations": [
+   "手頃な値段",
+   "手頃なサイズ"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3321,
+  "front": "高価",
+  "reading": "こうか",
+  "meaning": "昂贵；高价",
+  "senses": [
+   {
+    "gloss": "昂贵；高价",
+    "example": "高価な時計を買った。",
+    "example_zh": "买了块昂贵的手表。"
+   }
+  ],
+  "collocations": [
+   "高価な品",
+   "高価すぎる"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3322,
+  "front": "率直",
+  "reading": "そっちょく",
+  "meaning": "坦率；直率",
+  "senses": [
+   {
+    "gloss": "坦率；直率",
+    "example": "率直な意見を聞かせてください。",
+    "example_zh": "请说说你坦率的意见。"
+   }
+  ],
+  "collocations": [
+   "率直に言う",
+   "率直な人"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3323,
+  "front": "積極的",
+  "reading": "せっきょくてき",
+  "meaning": "积极的",
+  "senses": [
+   {
+    "gloss": "积极的",
+    "example": "彼は積極的に発言する。",
+    "example_zh": "他积极发言。"
+   }
+  ],
+  "collocations": [
+   "積極的な態度",
+   "積極的に参加する"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3324,
+  "front": "圧倒的",
+  "reading": "あっとうてき",
+  "meaning": "压倒性的",
+  "senses": [
+   {
+    "gloss": "压倒性的",
+    "example": "圧倒的な差で勝った。",
+    "example_zh": "以压倒性差距获胜。"
+   }
+  ],
+  "collocations": [
+   "圧倒的な人気",
+   "圧倒的に多い"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3325,
+  "front": "なだらか",
+  "reading": "なだらか",
+  "meaning": "平缓；平稳",
+  "senses": [
+   {
+    "gloss": "平缓；平稳",
+    "example": "なだらかな坂道を歩いた。",
+    "example_zh": "走在平缓的坡道上。"
+   }
+  ],
+  "collocations": [
+   "なだらかな曲線",
+   "なだらかな斜面"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3326,
+  "front": "慎重",
+  "reading": "しんちょう",
+  "meaning": "慎重；谨慎",
+  "senses": [
+   {
+    "gloss": "慎重；谨慎",
+    "example": "慎重に言葉を選んだ。",
+    "example_zh": "慎重地斟酌了用词。"
+   }
+  ],
+  "collocations": [
+   "慎重な判断",
+   "慎重派"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3327,
+  "front": "和やか",
+  "reading": "なごやか",
+  "meaning": "和睦；温和",
+  "senses": [
+   {
+    "gloss": "和睦；温和",
+    "example": "和やかな雰囲気の会議だった。",
+    "example_zh": "是场气氛和睦的会议。"
+   }
+  ],
+  "collocations": [
+   "和やかに進む",
+   "和やかな表情"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3328,
+  "front": "華やか",
+  "reading": "はなやか",
+  "meaning": "华丽；热闹；光鲜",
+  "senses": [
+   {
+    "gloss": "华丽；热闹；光鲜",
+    "example": "華やかな舞台だった。",
+    "example_zh": "是场华丽的演出。"
+   }
+  ],
+  "collocations": [
+   "華やかな衣装",
+   "華やかに飾る"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3329,
+  "front": "鮮やか",
+  "reading": "あざやか",
+  "meaning": "鲜艳；鲜明；精湛",
+  "senses": [
+   {
+    "gloss": "鲜艳；鲜明；精湛",
+    "example": "鮮やかな手つきで料理した。",
+    "example_zh": "以精湛的手法做菜。"
+   }
+  ],
+  "collocations": [
+   "鮮やかな色",
+   "鮮やかに決まる"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3330,
+  "front": "奇妙",
+  "reading": "きみょう",
+  "meaning": "奇妙；古怪",
+  "senses": [
+   {
+    "gloss": "奇妙；古怪",
+    "example": "奇妙な夢を見た。",
+    "example_zh": "做了个奇妙的梦。"
+   }
+  ],
+  "collocations": [
+   "奇妙な話",
+   "奇妙な感じ"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3331,
+  "front": "あえて",
+  "reading": "あえて",
+  "meaning": "敢于；特意（硬要）",
+  "senses": [
+   {
+    "gloss": "敢于；特意（硬要）",
+    "example": "あえて難しい道を選んだ。",
+    "example_zh": "特意选了难走的路。"
+   }
+  ],
+  "collocations": [
+   "あえて言えば",
+   "あえて挑戦する"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3332,
+  "front": "てっきり",
+  "reading": "てっきり",
+  "meaning": "原以为（结果并非如此）",
+  "senses": [
+   {
+    "gloss": "原以为（结果并非如此）",
+    "example": "てっきり今日だと思っていた。",
+    "example_zh": "我还以为就是今天呢。"
+   }
+  ],
+  "collocations": [
+   "てっきり〜だと思った"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3333,
+  "front": "大いに",
+  "reading": "おおいに",
+  "meaning": "非常；大大地",
+  "senses": [
+   {
+    "gloss": "非常；大大地",
+    "example": "大いに楽しんでください。",
+    "example_zh": "请尽情享受。"
+   }
+  ],
+  "collocations": [
+   "大いに役立つ",
+   "大いに歓迎する"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3334,
+  "front": "むしろ",
+  "reading": "むしろ",
+  "meaning": "与其…不如；反倒",
+  "senses": [
+   {
+    "gloss": "与其…不如；反倒",
+    "example": "叱るより、むしろ褒めた方がいい。",
+    "example_zh": "与其批评，不如表扬更好。"
+   }
+  ],
+  "collocations": [
+   "むしろ逆",
+   "むしろ好都合"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3335,
+  "front": "いわば",
+  "reading": "いわば",
+  "meaning": "可以说；好比",
+  "senses": [
+   {
+    "gloss": "可以说；好比",
+    "example": "彼は、いわばチームの柱だ。",
+    "example_zh": "他可以说是团队的顶梁柱。"
+   }
+  ],
+  "collocations": [
+   "いわば〜のようなもの"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3336,
+  "front": "もしかすると",
+  "reading": "もしかすると",
+  "meaning": "或许；说不定",
+  "senses": [
+   {
+    "gloss": "或许；说不定",
+    "example": "もしかすると、雨が降るかもしれない。",
+    "example_zh": "说不定会下雨。"
+   }
+  ],
+  "collocations": [
+   "もしかすると〜かもしれない"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3337,
+  "front": "こそこそ",
+  "reading": "こそこそ",
+  "meaning": "偷偷摸摸；悄悄",
+  "senses": [
+   {
+    "gloss": "偷偷摸摸；悄悄",
+    "example": "彼はこそこそと部屋を出た。",
+    "example_zh": "他偷偷摸摸地出了房间。"
+   }
+  ],
+  "collocations": [
+   "こそこそ隠れる",
+   "こそこそ話す"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3338,
+  "front": "つくづく",
+  "reading": "つくづく",
+  "meaning": "深切；仔细；由衷",
+  "senses": [
+   {
+    "gloss": "深切；仔细；由衷",
+    "example": "健康の大切さをつくづく感じた。",
+    "example_zh": "深切地感到了健康的重要。"
+   }
+  ],
+  "collocations": [
+   "つくづく思う",
+   "つくづく嫌になる"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3339,
+  "front": "きっぱり",
+  "reading": "きっぱり",
+  "meaning": "干脆；断然",
+  "senses": [
+   {
+    "gloss": "干脆；断然",
+    "example": "きっぱり断った。",
+    "example_zh": "干脆地拒绝了。"
+   }
+  ],
+  "collocations": [
+   "きっぱりと言う",
+   "きっぱり断る"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3340,
+  "front": "ぎっしり",
+  "reading": "ぎっしり",
+  "meaning": "满满地；挤得紧紧",
+  "senses": [
+   {
+    "gloss": "满满地；挤得紧紧",
+    "example": "予定がぎっしり詰まっている。",
+    "example_zh": "日程排得满满的。"
+   }
+  ],
+  "collocations": [
+   "ぎっしり詰まる",
+   "ぎっしり並ぶ"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3341,
+  "front": "めっきり",
+  "reading": "めっきり",
+  "meaning": "明显；显著（变化）",
+  "senses": [
+   {
+    "gloss": "明显；显著（变化）",
+    "example": "最近、めっきり寒くなった。",
+    "example_zh": "最近明显冷起来了。"
+   }
+  ],
+  "collocations": [
+   "めっきり減る",
+   "めっきり老ける"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3342,
+  "front": "今さら",
+  "reading": "いまさら",
+  "meaning": "事到如今；现在才",
+  "senses": [
+   {
+    "gloss": "事到如今；现在才",
+    "example": "今さら謝っても遅い。",
+    "example_zh": "事到如今道歉也晚了。"
+   }
+  ],
+  "collocations": [
+   "今さら聞けない",
+   "今さらながら"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3343,
+  "front": "ぞっと",
+  "reading": "ぞっと",
+  "meaning": "毛骨悚然；打寒颤",
+  "senses": [
+   {
+    "gloss": "毛骨悚然；打寒颤",
+    "example": "その話を聞いて、ぞっとした。",
+    "example_zh": "听了那件事，我毛骨悚然。"
+   }
+  ],
+  "collocations": [
+   "ぞっとする",
+   "ぞっとしない"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3344,
+  "front": "ちらっと",
+  "reading": "ちらっと",
+  "meaning": "一闪；瞥一眼",
+  "senses": [
+   {
+    "gloss": "一闪；瞥一眼",
+    "example": "彼女をちらっと見た。",
+    "example_zh": "瞥了她一眼。"
+   }
+  ],
+  "collocations": [
+   "ちらっと見る",
+   "ちらっと聞いた"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3345,
+  "front": "わりと",
+  "reading": "わりと",
+  "meaning": "比较；还算",
+  "senses": [
+   {
+    "gloss": "比较；还算",
+    "example": "この店はわりと安い。",
+    "example_zh": "这家店还算便宜。"
+   }
+  ],
+  "collocations": [
+   "わりと簡単",
+   "わりと近い"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3346,
+  "front": "せっせと",
+  "reading": "せっせと",
+  "meaning": "拼命地；孜孜不倦",
+  "senses": [
+   {
+    "gloss": "拼命地；孜孜不倦",
+    "example": "彼はせっせと勉強している。",
+    "example_zh": "他一直在埋头学习。"
+   }
+  ],
+  "collocations": [
+   "せっせと働く",
+   "せっせと通う"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3347,
+  "front": "さっと",
+  "reading": "さっと",
+  "meaning": "迅速；啪地一下子",
+  "senses": [
+   {
+    "gloss": "迅速；啪地一下子",
+    "example": "彼はさっと席を立った。",
+    "example_zh": "他迅速地站了起来。"
+   }
+  ],
+  "collocations": [
+   "さっと読む",
+   "さっと帰る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3348,
+  "front": "ごく",
+  "reading": "ごく",
+  "meaning": "极其；非常",
+  "senses": [
+   {
+    "gloss": "极其；非常",
+    "example": "ごく普通の家庭だ。",
+    "example_zh": "是个极其普通的家庭。"
+   }
+  ],
+  "collocations": [
+   "ごく一部",
+   "ごく自然に"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3349,
+  "front": "せいぜい",
+  "reading": "せいぜい",
+  "meaning": "充其量；最多",
+  "senses": [
+   {
+    "gloss": "充其量；最多",
+    "example": "せいぜい三人しか来ないだろう。",
+    "example_zh": "顶多也就来三个人吧。"
+   }
+  ],
+  "collocations": [
+   "せいぜい〜くらい",
+   "せいぜい頑張る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3350,
+  "front": "ずらり",
+  "reading": "ずらり",
+  "meaning": "一长排；成排",
+  "senses": [
+   {
+    "gloss": "一长排；成排",
+    "example": "本がずらりと並んでいる。",
+    "example_zh": "书整齐地排成一排。"
+   }
+  ],
+  "collocations": [
+   "ずらりと並ぶ",
+   "ずらりと揃う"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3351,
+  "front": "てきぱき",
+  "reading": "てきぱき",
+  "meaning": "麻利；干脆利落",
+  "senses": [
+   {
+    "gloss": "麻利；干脆利落",
+    "example": "彼女はてきぱきと仕事をこなす。",
+    "example_zh": "她干活麻利利索。"
+   }
+  ],
+  "collocations": [
+   "てきぱき処理する",
+   "てきぱきした対応"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3352,
+  "front": "ろくに",
+  "reading": "ろくに",
+  "meaning": "好好地（多用于否定）",
+  "senses": [
+   {
+    "gloss": "好好地（多用于否定）",
+    "example": "昨夜はろくに眠れなかった。",
+    "example_zh": "昨晚没能好好睡。"
+   }
+  ],
+  "collocations": [
+   "ろくに食べない",
+   "ろくに話さない"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3353,
+  "front": "ほぼ",
+  "reading": "ほぼ",
+  "meaning": "大体上；差不多",
+  "senses": [
+   {
+    "gloss": "大体上；差不多",
+    "example": "仕事はほぼ終わった。",
+    "example_zh": "工作差不多做完了。"
+   }
+  ],
+  "collocations": [
+   "ほぼ毎日",
+   "ほぼ同じ"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3354,
+  "front": "いったん",
+  "reading": "いったん",
+  "meaning": "一旦；暂且",
+  "senses": [
+   {
+    "gloss": "一旦；暂且",
+    "example": "いったん家に帰ってから行く。",
+    "example_zh": "先回一趟家再去。"
+   }
+  ],
+  "collocations": [
+   "いったん止める",
+   "いったん帰る"
+  ],
+  "cat": "地道表达",
+  "accent": 0
+ },
+ {
+  "id": 3355,
+  "front": "やがて",
+  "reading": "やがて",
+  "meaning": "不久；很快；终将",
+  "senses": [
+   {
+    "gloss": "不久；很快；终将",
+    "example": "やがて春が来る。",
+    "example_zh": "春天不久就会到来。"
+   }
+  ],
+  "collocations": [
+   "やがて始まる",
+   "やがて分かる"
+  ],
+  "cat": "地道表达",
+  "accent": 0
  }
 ]
