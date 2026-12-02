@@ -78498,5 +78498,1495 @@
   ],
   "cat": "地道表达",
   "accent": 0
+ },
+ {
+  "id": 3356,
+  "front": "のろのろ",
+  "reading": "のろのろ",
+  "meaning": "迟缓；慢吞吞",
+  "senses": [
+   {
+    "gloss": "迟缓；慢吞吞",
+    "example": "のろのろと進む。",
+    "example_zh": "慢吞吞地前进。"
+   }
+  ],
+  "collocations": [
+   "のろのろ運転",
+   "のろのろ歩く"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3357,
+  "front": "のんびり",
+  "reading": "のんびり",
+  "meaning": "悠闲地",
+  "senses": [
+   {
+    "gloss": "悠闲地",
+    "example": "のんびり暮らす。",
+    "example_zh": "悠闲度日。"
+   }
+  ],
+  "collocations": [
+   "のんびり過ごす"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3358,
+  "front": "ぐるぐる",
+  "reading": "ぐるぐる",
+  "meaning": "转圈圈",
+  "senses": [
+   {
+    "gloss": "转圈圈",
+    "example": "池の周りをぐるぐると回る。",
+    "example_zh": "绕着池子一圈圈打转。"
+   }
+  ],
+  "collocations": [
+   "ぐるぐる回る",
+   "ぐるぐる巻き"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3359,
+  "front": "軽々と",
+  "reading": "かるがると",
+  "meaning": "轻松地；轻易地",
+  "senses": [
+   {
+    "gloss": "轻松地；轻易地",
+    "example": "重い荷物を軽々と持ち上げた。",
+    "example_zh": "轻松地举起沉重的行李。"
+   }
+  ],
+  "collocations": [
+   "軽々と持ち上げる"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3360,
+  "front": "順々に",
+  "reading": "じゅんじゅんに",
+  "meaning": "依次",
+  "senses": [
+   {
+    "gloss": "依次",
+    "example": "順々に席を立つ。",
+    "example_zh": "依次起身离席。"
+   }
+  ],
+  "collocations": [
+   "順々に回す"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3361,
+  "front": "徐々に",
+  "reading": "じょじょに",
+  "meaning": "徐徐地；一点一点地",
+  "senses": [
+   {
+    "gloss": "徐徐地；一点一点地",
+    "example": "景気が徐々に回復する。",
+    "example_zh": "经济慢慢复苏。"
+   }
+  ],
+  "collocations": [
+   "徐々に増える"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3362,
+  "front": "細々と",
+  "reading": "こまごまと",
+  "meaning": "琐碎；详细",
+  "senses": [
+   {
+    "gloss": "琐碎；详细",
+    "example": "細々と話す。",
+    "example_zh": "细细述说。"
+   }
+  ],
+  "collocations": [
+   "細々と暮らす"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3363,
+  "front": "相次いで",
+  "reading": "あいついで",
+  "meaning": "一个接着一个；相继地",
+  "senses": [
+   {
+    "gloss": "一个接着一个；相继地",
+    "example": "わたしの計画は相次いで失敗した。",
+    "example_zh": "我的计划接连失败。"
+   }
+  ],
+  "collocations": [
+   "相次いで起こる"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3364,
+  "front": "間もなく",
+  "reading": "まもなく",
+  "meaning": "不久；马上",
+  "senses": [
+   {
+    "gloss": "不久；马上",
+    "example": "病気になったが、まもなく回復した。",
+    "example_zh": "生病了，但不久就康复了。"
+   }
+  ],
+  "collocations": [
+   "間もなく到着する"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3365,
+  "front": "ぐんぐん",
+  "reading": "ぐんぐん",
+  "meaning": "用力；迅速地；不断地",
+  "senses": [
+   {
+    "gloss": "用力；迅速地；不断地",
+    "example": "背がぐんぐん伸びる。",
+    "example_zh": "个子蹭蹭长高。"
+   }
+  ],
+  "collocations": [
+   "ぐんぐん伸びる"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3366,
+  "front": "すいすい",
+  "reading": "すいすい",
+  "meaning": "轻快地前进；顺利地进行",
+  "senses": [
+   {
+    "gloss": "轻快地前进；顺利地进行",
+    "example": "すいすい泳ぐ。",
+    "example_zh": "轻快地游泳。"
+   }
+  ],
+  "collocations": [
+   "すいすい進む"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3367,
+  "front": "ぶかぶか",
+  "reading": "ぶかぶか",
+  "meaning": "肥大",
+  "senses": [
+   {
+    "gloss": "肥大",
+    "example": "このズボンはぶかぶかだ。",
+    "example_zh": "这条裤子很肥大。"
+   }
+  ],
+  "collocations": [
+   "ぶかぶかの服"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3368,
+  "front": "ぶらぶら",
+  "reading": "ぶらぶら",
+  "meaning": "溜达；闲逛",
+  "senses": [
+   {
+    "gloss": "溜达；闲逛",
+    "example": "公園をぶらぶら散歩する。",
+    "example_zh": "在公园闲逛。"
+   }
+  ],
+  "collocations": [
+   "ぶらぶら歩く"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3369,
+  "front": "ぐらぐら",
+  "reading": "ぐらぐら",
+  "meaning": "摇晃；摇摆不定",
+  "senses": [
+   {
+    "gloss": "摇晃；摇摆不定",
+    "example": "地震で家がぐらぐらする。",
+    "example_zh": "因为地震，房子摇摇晃晃。"
+   }
+  ],
+  "collocations": [
+   "ぐらぐら揺れる"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3370,
+  "front": "がらがら",
+  "reading": "がらがら",
+  "meaning": "空荡荡",
+  "senses": [
+   {
+    "gloss": "空荡荡",
+    "example": "今日は平日なのに、電車の中ががらがらだ。",
+    "example_zh": "今天虽是工作日，电车里却空荡荡的。"
+   }
+  ],
+  "collocations": [
+   "がらがらに空いている"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3371,
+  "front": "ばらばら",
+  "reading": "ばらばら",
+  "meaning": "散乱；凌乱",
+  "senses": [
+   {
+    "gloss": "散乱；凌乱",
+    "example": "壊れてばらばらになった。",
+    "example_zh": "坏掉，散成一堆。"
+   }
+  ],
+  "collocations": [
+   "ばらばらになる"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3372,
+  "front": "ぼんやり",
+  "reading": "ぼんやり",
+  "meaning": "模糊地；呆呆地；心不在焉",
+  "senses": [
+   {
+    "gloss": "模糊地；呆呆地；心不在焉",
+    "example": "記憶がぼんやりしていてはっきり思い出せない。",
+    "example_zh": "记忆模糊，没办法清晰回想起来。"
+   }
+  ],
+  "collocations": [
+   "ぼんやりする",
+   "ぼんやり見る"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3373,
+  "front": "ふんわり",
+  "reading": "ふんわり",
+  "meaning": "松软；蓬松",
+  "senses": [
+   {
+    "gloss": "松软；蓬松",
+    "example": "ふんわりとした布団。",
+    "example_zh": "蓬松柔软的被子。"
+   }
+  ],
+  "collocations": [
+   "ふんわりした食感"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3374,
+  "front": "うっすら",
+  "reading": "うっすら",
+  "meaning": "隐约；淡淡地；薄薄地",
+  "senses": [
+   {
+    "gloss": "隐约；淡淡地；薄薄地",
+    "example": "雪がうっすらと積もる。",
+    "example_zh": "薄薄积了一层雪。"
+   }
+  ],
+  "collocations": [
+   "うっすらと見える"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3375,
+  "front": "しっとり",
+  "reading": "しっとり",
+  "meaning": "湿润；潮湿；宁静",
+  "senses": [
+   {
+    "gloss": "湿润；潮湿；宁静",
+    "example": "しっとりした感触。",
+    "example_zh": "湿润的触感。"
+   }
+  ],
+  "collocations": [
+   "しっとりした肌"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3376,
+  "front": "どろどろ",
+  "reading": "どろどろ",
+  "meaning": "黏糊糊的",
+  "senses": [
+   {
+    "gloss": "黏糊糊的",
+    "example": "アイスクリームがどろどろになった。",
+    "example_zh": "冰淇淋融化得黏糊糊的。"
+   }
+  ],
+  "collocations": [
+   "どろどろに溶ける"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3377,
+  "front": "ふさふさ",
+  "reading": "ふさふさ",
+  "meaning": "浓密的；繁茂的",
+  "senses": [
+   {
+    "gloss": "浓密的；繁茂的",
+    "example": "黒髪がふさふさしている。",
+    "example_zh": "黑发浓密。"
+   }
+  ],
+  "collocations": [
+   "ふさふさの髪"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3378,
+  "front": "べたべた",
+  "reading": "べたべた",
+  "meaning": "发黏；黏糊糊",
+  "senses": [
+   {
+    "gloss": "发黏；黏糊糊",
+    "example": "汗で体がべたべたする。",
+    "example_zh": "身上因为出汗黏糊糊的。"
+   }
+  ],
+  "collocations": [
+   "べたべたする"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3379,
+  "front": "おおよそ",
+  "reading": "おおよそ",
+  "meaning": "大约；大概；大体",
+  "senses": [
+   {
+    "gloss": "大约；大概；大体",
+    "example": "おおよそ1か月前のことです。",
+    "example_zh": "大约是一个月前的事了。"
+   }
+  ],
+  "collocations": [
+   "おおよその見当"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3380,
+  "front": "はきはき",
+  "reading": "はきはき",
+  "meaning": "爽快；干脆；麻利",
+  "senses": [
+   {
+    "gloss": "爽快；干脆；麻利",
+    "example": "はきはきと答える。",
+    "example_zh": "干脆利落地回答。"
+   }
+  ],
+  "collocations": [
+   "はきはき答える"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3381,
+  "front": "いつの間にか",
+  "reading": "いつのまにか",
+  "meaning": "不知不觉；不知何时",
+  "senses": [
+   {
+    "gloss": "不知不觉；不知何时",
+    "example": "子供はいつの間にか大きくなっています。",
+    "example_zh": "孩子不知不觉长大了。"
+   }
+  ],
+  "collocations": [
+   "いつの間にか寝ていた"
+  ],
+  "cat": "地道表达",
+  "accent": 5
+ },
+ {
+  "id": 3382,
+  "front": "次第に",
+  "reading": "しだいに",
+  "meaning": "逐渐地",
+  "senses": [
+   {
+    "gloss": "逐渐地",
+    "example": "次第に空が暗くなった。",
+    "example_zh": "天色渐渐暗了下来。"
+   }
+  ],
+  "collocations": [
+   "次第に慣れる"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3383,
+  "front": "じめじめ",
+  "reading": "じめじめ",
+  "meaning": "潮湿的",
+  "senses": [
+   {
+    "gloss": "潮湿的",
+    "example": "じめじめした土地。",
+    "example_zh": "潮湿的土地。"
+   }
+  ],
+  "collocations": [
+   "じめじめした梅雨"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3384,
+  "front": "ちくちく",
+  "reading": "ちくちく",
+  "meaning": "刺痛；扎得慌",
+  "senses": [
+   {
+    "gloss": "刺痛；扎得慌",
+    "example": "胃がちくちく痛む。",
+    "example_zh": "胃部刺痛。"
+   }
+  ],
+  "collocations": [
+   "ちくちく痛む"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3385,
+  "front": "くたくた",
+  "reading": "くたくた",
+  "meaning": "筋疲力尽",
+  "senses": [
+   {
+    "gloss": "筋疲力尽",
+    "example": "一日歩いてくたくただ。",
+    "example_zh": "走了一整天，累得筋疲力尽。"
+   }
+  ],
+  "collocations": [
+   "くたくたに疲れる"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3386,
+  "front": "ぶくぶく",
+  "reading": "ぶくぶく",
+  "meaning": "冒泡；发胖",
+  "senses": [
+   {
+    "gloss": "冒泡；发胖",
+    "example": "最近ストレス食いでぶくぶく太ってきた。",
+    "example_zh": "最近因为压力性暴饮暴食，胖得圆滚滚的。"
+   }
+  ],
+  "collocations": [
+   "ぶくぶく太る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3387,
+  "front": "それぞれ",
+  "reading": "それぞれ",
+  "meaning": "各自；分别",
+  "senses": [
+   {
+    "gloss": "各自；分别",
+    "example": "それぞれ特色がある。",
+    "example_zh": "各有特色。"
+   }
+  ],
+  "collocations": [
+   "それぞれの意見"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3388,
+  "front": "たちまち",
+  "reading": "たちまち",
+  "meaning": "眨眼之间；忽然",
+  "senses": [
+   {
+    "gloss": "眨眼之间；忽然",
+    "example": "切符はたちまち売り切れた。",
+    "example_zh": "车票转眼就卖光了。"
+   }
+  ],
+  "collocations": [
+   "たちまち売り切れる"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3389,
+  "front": "こつこつ",
+  "reading": "こつこつ",
+  "meaning": "孜孜不倦；勤勉",
+  "senses": [
+   {
+    "gloss": "孜孜不倦；勤勉",
+    "example": "こつこつ働く。",
+    "example_zh": "勤恳踏实地工作。"
+   }
+  ],
+  "collocations": [
+   "こつこつ貯金する"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3390,
+  "front": "知らず知らず",
+  "reading": "しらずしらず",
+  "meaning": "不知不觉地",
+  "senses": [
+   {
+    "gloss": "不知不觉地",
+    "example": "知らず知らずのうちに眠ってしまった。",
+    "example_zh": "不知不觉睡着了。"
+   }
+  ],
+  "collocations": [
+   "知らず知らずのうちに"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3391,
+  "front": "うとうと",
+  "reading": "うとうと",
+  "meaning": "迷迷糊糊；打盹儿",
+  "senses": [
+   {
+    "gloss": "迷迷糊糊；打盹儿",
+    "example": "仕事中にうとうとしてしまった。",
+    "example_zh": "上班的时候打起了瞌睡。"
+   }
+  ],
+  "collocations": [
+   "うとうとする"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3392,
+  "front": "さっぱり",
+  "reading": "さっぱり",
+  "meaning": "干净利落；清爽；爽快",
+  "senses": [
+   {
+    "gloss": "干净利落；清爽；爽快",
+    "example": "さっぱりした食べ物。",
+    "example_zh": "清爽的食物。"
+   }
+  ],
+  "collocations": [
+   "さっぱりした味",
+   "さっぱり分からない"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3393,
+  "front": "びっしょり",
+  "reading": "びっしょり",
+  "meaning": "湿透",
+  "senses": [
+   {
+    "gloss": "湿透",
+    "example": "雨で服がびっしょりになった。",
+    "example_zh": "衣服被雨淋得湿透。"
+   }
+  ],
+  "collocations": [
+   "びっしょり濡れる"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3394,
+  "front": "あいにく",
+  "reading": "あいにく",
+  "meaning": "不凑巧",
+  "senses": [
+   {
+    "gloss": "不凑巧",
+    "example": "彼を訪ねたが、あいにく留守だった。",
+    "example_zh": "去拜访他，不巧他不在家。"
+   }
+  ],
+  "collocations": [
+   "あいにくの雨"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3395,
+  "front": "わざわざ",
+  "reading": "わざわざ",
+  "meaning": "特地；特意",
+  "senses": [
+   {
+    "gloss": "特地；特意",
+    "example": "わざわざ来てくれた。",
+    "example_zh": "特地过来。"
+   }
+  ],
+  "collocations": [
+   "わざわざ来る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3396,
+  "front": "およそ",
+  "reading": "およそ",
+  "meaning": "大体；大概",
+  "senses": [
+   {
+    "gloss": "大体；大概",
+    "example": "東京の人口はおよそ1300万人。",
+    "example_zh": "东京人口大约1300万人。"
+   }
+  ],
+  "collocations": [
+   "およその数"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3397,
+  "front": "ぴったり",
+  "reading": "ぴったり",
+  "meaning": "紧紧地；正合适",
+  "senses": [
+   {
+    "gloss": "紧紧地；正合适",
+    "example": "この服は体にぴったり合う。",
+    "example_zh": "这件衣服很合身。"
+   }
+  ],
+  "collocations": [
+   "ぴったり合う",
+   "ぴったりサイズ"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3398,
+  "front": "うっかり",
+  "reading": "うっかり",
+  "meaning": "不注意；不留神",
+  "senses": [
+   {
+    "gloss": "不注意；不留神",
+    "example": "うっかりして転んでしまった。",
+    "example_zh": "一不留神摔倒了。"
+   }
+  ],
+  "collocations": [
+   "うっかりミス",
+   "うっかり忘れる"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3399,
+  "front": "じっと",
+  "reading": "じっと",
+  "meaning": "一动不动",
+  "senses": [
+   {
+    "gloss": "一动不动",
+    "example": "じっと座っている。",
+    "example_zh": "一动不动地坐着。"
+   }
+  ],
+  "collocations": [
+   "じっと見る",
+   "じっと我慢する"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3400,
+  "front": "かさかさ",
+  "reading": "かさかさ",
+  "meaning": "干燥；干巴巴",
+  "senses": [
+   {
+    "gloss": "干燥；干巴巴",
+    "example": "手がかさかさになる。",
+    "example_zh": "手变得干巴巴的。"
+   }
+  ],
+  "collocations": [
+   "かさかさの肌"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3401,
+  "front": "さっさと",
+  "reading": "さっさと",
+  "meaning": "赶快地；迅速地",
+  "senses": [
+   {
+    "gloss": "赶快地；迅速地",
+    "example": "仕事をさっさと片付ける。",
+    "example_zh": "赶紧把工作收拾妥当。"
+   }
+  ],
+  "collocations": [
+   "さっさと帰る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3402,
+  "front": "生き生き",
+  "reading": "いきいき",
+  "meaning": "生动的；栩栩如生",
+  "senses": [
+   {
+    "gloss": "生动的；栩栩如生",
+    "example": "この絵は生き生きとしている。",
+    "example_zh": "这幅画栩栩如生。"
+   }
+  ],
+  "collocations": [
+   "生き生きと描く"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3403,
+  "front": "せっかく",
+  "reading": "せっかく",
+  "meaning": "特意；难得；好不容易",
+  "senses": [
+   {
+    "gloss": "特意；难得；好不容易",
+    "example": "せっかくの日曜日だというのに朝から雨だ。",
+    "example_zh": "难得的周日，却从早上就下起了雨。"
+   }
+  ],
+  "collocations": [
+   "せっかくの休み",
+   "せっかくだから"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3404,
+  "front": "きらきら",
+  "reading": "きらきら",
+  "meaning": "闪闪发光；耀眼",
+  "senses": [
+   {
+    "gloss": "闪闪发光；耀眼",
+    "example": "星がきらきら光る。",
+    "example_zh": "星星闪闪发光。"
+   }
+  ],
+  "collocations": [
+   "きらきら光る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3405,
+  "front": "わずかに",
+  "reading": "わずかに",
+  "meaning": "仅仅一点",
+  "senses": [
+   {
+    "gloss": "仅仅一点",
+    "example": "値段がわずかに上がった。",
+    "example_zh": "价格小幅上涨。"
+   }
+  ],
+  "collocations": [
+   "わずかな差"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3406,
+  "front": "いきなり",
+  "reading": "いきなり",
+  "meaning": "突然",
+  "senses": [
+   {
+    "gloss": "突然",
+    "example": "いきなり泣き出す。",
+    "example_zh": "突然哭起来。"
+   }
+  ],
+  "collocations": [
+   "いきなり始まる"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3407,
+  "front": "ごろごろ",
+  "reading": "ごろごろ",
+  "meaning": "滚动；无所事事",
+  "senses": [
+   {
+    "gloss": "滚动；无所事事",
+    "example": "失業して毎日ごろごろしている。",
+    "example_zh": "失业了，每天无所事事闲晃。"
+   }
+  ],
+  "collocations": [
+   "家でごろごろする"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3408,
+  "front": "ゆらゆら",
+  "reading": "ゆらゆら",
+  "meaning": "摇摆；摇曳",
+  "senses": [
+   {
+    "gloss": "摇摆；摇曳",
+    "example": "炎がゆらゆら揺れる。",
+    "example_zh": "火焰摇曳晃动。"
+   }
+  ],
+  "collocations": [
+   "ゆらゆら揺れる"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3409,
+  "front": "うろうろ",
+  "reading": "うろうろ",
+  "meaning": "彷徨；转来转去",
+  "senses": [
+   {
+    "gloss": "彷徨；转来转去",
+    "example": "うろうろと歩き回る。",
+    "example_zh": "来回徘徊、转来转去。"
+   }
+  ],
+  "collocations": [
+   "うろうろ歩き回る"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3410,
+  "front": "すらすら",
+  "reading": "すらすら",
+  "meaning": "流利地；流畅地；顺利地",
+  "senses": [
+   {
+    "gloss": "流利地；流畅地；顺利地",
+    "example": "すらすらと答える。",
+    "example_zh": "流利地作答。"
+   }
+  ],
+  "collocations": [
+   "すらすら読める"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3411,
+  "front": "着々",
+  "reading": "ちゃくちゃく",
+  "meaning": "稳步",
+  "senses": [
+   {
+    "gloss": "稳步",
+    "example": "仕事が着々と進んでいる。",
+    "example_zh": "工作稳步推进。"
+   }
+  ],
+  "collocations": [
+   "着々と準備する"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3412,
+  "front": "続々と",
+  "reading": "ぞくぞく",
+  "meaning": "陆续；相继",
+  "senses": [
+   {
+    "gloss": "陆续；相继",
+    "example": "続々と人が出てきた。",
+    "example_zh": "人们陆续走了出来。"
+   }
+  ],
+  "collocations": [
+   "続々と集まる"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3413,
+  "front": "いらいら",
+  "reading": "いらいら",
+  "meaning": "焦躁；急躁",
+  "senses": [
+   {
+    "gloss": "焦躁；急躁",
+    "example": "いらいらしながら電車を待つ。",
+    "example_zh": "焦躁不安地等电车。"
+   }
+  ],
+  "collocations": [
+   "いらいらする"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3414,
+  "front": "わくわく",
+  "reading": "わくわく",
+  "meaning": "激动；紧张；兴奋",
+  "senses": [
+   {
+    "gloss": "激动；紧张；兴奋",
+    "example": "彼女に会えると思うとわくわくする。",
+    "example_zh": "一想到能见到她就兴奋不已。"
+   }
+  ],
+  "collocations": [
+   "わくわくする"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3415,
+  "front": "すっきり",
+  "reading": "すっきり",
+  "meaning": "舒畅；痛快；利索",
+  "senses": [
+   {
+    "gloss": "舒畅；痛快；利索",
+    "example": "頭がすっきりする。",
+    "example_zh": "头脑清爽。"
+   }
+  ],
+  "collocations": [
+   "すっきりする",
+   "すっきりしたデザイン"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3416,
+  "front": "やや",
+  "reading": "やや",
+  "meaning": "稍微",
+  "senses": [
+   {
+    "gloss": "稍微",
+    "example": "実物よりやや小さい。",
+    "example_zh": "比实物稍小一点。"
+   }
+  ],
+  "collocations": [
+   "やや大きめ"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3417,
+  "front": "だぶだぶ",
+  "reading": "だぶだぶ",
+  "meaning": "又肥又大",
+  "senses": [
+   {
+    "gloss": "又肥又大",
+    "example": "だぶだぶのコート。",
+    "example_zh": "宽大不合身的外套。"
+   }
+  ],
+  "collocations": [
+   "だぶだぶのズボン"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3418,
+  "front": "ぐったり",
+  "reading": "ぐったり",
+  "meaning": "筋疲力尽；无精打采",
+  "senses": [
+   {
+    "gloss": "筋疲力尽；无精打采",
+    "example": "高熱でぐったりする。",
+    "example_zh": "因为高烧浑身无力。"
+   }
+  ],
+  "collocations": [
+   "ぐったり疲れる"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3419,
+  "front": "ひそひそ",
+  "reading": "ひそひそ",
+  "meaning": "偷偷；悄悄；暗中",
+  "senses": [
+   {
+    "gloss": "偷偷；悄悄；暗中",
+    "example": "小声でひそひそ話す。",
+    "example_zh": "小声窃窃私语。"
+   }
+  ],
+  "collocations": [
+   "ひそひそ話す"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3420,
+  "front": "ばっさり",
+  "reading": "ばっさり",
+  "meaning": "一刀切断；彻底地",
+  "senses": [
+   {
+    "gloss": "一刀切断；彻底地",
+    "example": "髪をばっさり切る。",
+    "example_zh": "把头发一刀剪短。"
+   }
+  ],
+  "collocations": [
+   "ばっさり切る"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3421,
+  "front": "ばったり",
+  "reading": "ばったり",
+  "meaning": "突然倒下；突然相遇；突然停止",
+  "senses": [
+   {
+    "gloss": "突然倒下；突然相遇；突然停止",
+    "example": "疲れ切ってばったり倒れる。",
+    "example_zh": "筋疲力尽，猛地倒下。"
+   }
+  ],
+  "collocations": [
+   "ばったり会う",
+   "ばったり倒れる"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3422,
+  "front": "ぎりぎり",
+  "reading": "ぎりぎり",
+  "meaning": "最大限度；极限",
+  "senses": [
+   {
+    "gloss": "最大限度；极限",
+    "example": "最後の電車にぎりぎり間に合った。",
+    "example_zh": "勉强赶上了末班车。"
+   }
+  ],
+  "collocations": [
+   "ぎりぎり間に合う",
+   "ぎりぎりの生活"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3423,
+  "front": "でたらめに",
+  "reading": "でたらめ",
+  "meaning": "荒唐；胡来",
+  "senses": [
+   {
+    "gloss": "荒唐；胡来",
+    "example": "宿題をでたらめにやって、先生に怒られた。",
+    "example_zh": "作业乱写一通，被老师骂了。"
+   }
+  ],
+  "collocations": [
+   "でたらめな話"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3424,
+  "front": "わがままに",
+  "reading": "わがまま",
+  "meaning": "任性",
+  "senses": [
+   {
+    "gloss": "任性",
+    "example": "わがままにふるまう。",
+    "example_zh": "任性妄为。"
+   }
+  ],
+  "collocations": [
+   "わがままな子"
+  ],
+  "cat": "地道表达",
+  "accent": 4
+ },
+ {
+  "id": 3425,
+  "front": "ごちゃごちゃ",
+  "reading": "ごちゃごちゃ",
+  "meaning": "凌乱；混乱",
+  "senses": [
+   {
+    "gloss": "凌乱；混乱",
+    "example": "ごちゃごちゃに散らかす。",
+    "example_zh": "弄得乱七八糟。"
+   }
+  ],
+  "collocations": [
+   "ごちゃごちゃした部屋"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3426,
+  "front": "いちいち",
+  "reading": "いちいち",
+  "meaning": "一个一个；逐个",
+  "senses": [
+   {
+    "gloss": "一个一个；逐个",
+    "example": "いちいち述べる。",
+    "example_zh": "逐一说明。"
+   }
+  ],
+  "collocations": [
+   "いちいち確認する"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3427,
+  "front": "にっこり",
+  "reading": "にっこり",
+  "meaning": "微微一笑",
+  "senses": [
+   {
+    "gloss": "微微一笑",
+    "example": "彼女はにっこり笑って答えた。",
+    "example_zh": "她微微一笑答道。"
+   }
+  ],
+  "collocations": [
+   "にっこり笑う"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3428,
+  "front": "ぴかぴか",
+  "reading": "ぴかぴか",
+  "meaning": "闪闪发光",
+  "senses": [
+   {
+    "gloss": "闪闪发光",
+    "example": "ぴかぴかに磨かれた靴。",
+    "example_zh": "擦得锃亮的鞋子。"
+   }
+  ],
+  "collocations": [
+   "ぴかぴかに磨く"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3429,
+  "front": "ほかほか",
+  "reading": "ほかほか",
+  "meaning": "热乎乎；热腾腾",
+  "senses": [
+   {
+    "gloss": "热乎乎；热腾腾",
+    "example": "ほかほかのまんじゅう。",
+    "example_zh": "热乎乎的馒头。"
+   }
+  ],
+  "collocations": [
+   "ほかほかの料理"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3430,
+  "front": "がっかり",
+  "reading": "がっかり",
+  "meaning": "失望；灰心",
+  "senses": [
+   {
+    "gloss": "失望；灰心",
+    "example": "試合に負けてがっかりする。",
+    "example_zh": "输掉比赛十分失望。"
+   }
+  ],
+  "collocations": [
+   "がっかりする"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3431,
+  "front": "きちんと",
+  "reading": "きちんと",
+  "meaning": "整洁；正确；好好地",
+  "senses": [
+   {
+    "gloss": "整洁；正确；好好地",
+    "example": "きちんと部屋を片付けた。",
+    "example_zh": "把房间收拾得整整齐齐。"
+   }
+  ],
+  "collocations": [
+   "きちんと並べる"
+  ],
+  "cat": "地道表达",
+  "accent": 2
+ },
+ {
+  "id": 3432,
+  "front": "きょろきょろ",
+  "reading": "きょろきょろ",
+  "meaning": "不安地张望",
+  "senses": [
+   {
+    "gloss": "不安地张望",
+    "example": "きょろきょろと見回す。",
+    "example_zh": "慌张地四处张望。"
+   }
+  ],
+  "collocations": [
+   "きょろきょろ見回す"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3433,
+  "front": "たまたま",
+  "reading": "たまたま",
+  "meaning": "偶然；碰巧",
+  "senses": [
+   {
+    "gloss": "偶然；碰巧",
+    "example": "たまたま駅で友達に会いました。",
+    "example_zh": "在车站偶然碰到了朋友。"
+   }
+  ],
+  "collocations": [
+   "たまたま会う"
+  ],
+  "cat": "地道表达"
+ },
+ {
+  "id": 3434,
+  "front": "どしどし",
+  "reading": "どしどし",
+  "meaning": "依次；一个接一个地",
+  "senses": [
+   {
+    "gloss": "依次；一个接一个地",
+    "example": "どしどし片付ける。",
+    "example_zh": "接连不断地收拾。"
+   }
+  ],
+  "collocations": [
+   "どしどし応募する"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3435,
+  "front": "どっしり",
+  "reading": "どっしり",
+  "meaning": "沉重；坚固；有分量",
+  "senses": [
+   {
+    "gloss": "沉重；坚固；有分量",
+    "example": "どっしりした家具。",
+    "example_zh": "厚重结实的家具。"
+   }
+  ],
+  "collocations": [
+   "どっしり構える"
+  ],
+  "cat": "地道表达",
+  "accent": 3
+ },
+ {
+  "id": 3436,
+  "front": "うじゃうじゃ",
+  "reading": "うじゃうじゃ",
+  "meaning": "成群结队；密密麻麻",
+  "senses": [
+   {
+    "gloss": "成群结队；密密麻麻",
+    "example": "夏になると蚊がうじゃうじゃいて困る。",
+    "example_zh": "一到夏天蚊子成群，烦人。"
+   }
+  ],
+  "collocations": [
+   "うじゃうじゃいる"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3437,
+  "front": "ぶるぶる",
+  "reading": "ぶるぶる",
+  "meaning": "发抖；哆嗦",
+  "senses": [
+   {
+    "gloss": "发抖；哆嗦",
+    "example": "もう朝は寒くてぶるぶる震えちゃう。",
+    "example_zh": "早上很冷，冻得瑟瑟发抖。"
+   }
+  ],
+  "collocations": [
+   "ぶるぶる震える"
+  ],
+  "cat": "地道表达",
+  "accent": 1
+ },
+ {
+  "id": 3438,
+  "front": "さらさら",
+  "reading": "さらさら",
+  "meaning": "沙沙作响；流利地；干爽地",
+  "senses": [
+   {
+    "gloss": "沙沙作响；流利地；干爽地",
+    "example": "木の葉のさらさらという音が聞こえた。",
+    "example_zh": "听见树叶沙沙作响。"
+   }
+  ],
+  "collocations": [
+   "さらさらの髪",
+   "さらさら書く"
+  ],
+  "cat": "地道表达",
+  "accent": 1
  }
 ]
