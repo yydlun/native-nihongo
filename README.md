@@ -48,8 +48,9 @@ GitHub Actions 会自动重新打包并发布新版本，这个链接永远指�
 | `collocations` | 常用搭配短语数组 |
 | `cat` | 类别：動詞搭配 / IT / 敬語 / 地道表达 |
 
-音频在 `media/`：`<id>_front.mp3`（词条发音）、`<id>_ex.mp3`（第一条例句发音），
-由 Edge TTS（ja-JP-NanamiNeural）生成。
+音频在 `media/`：`<id>_front.mp3`（词条发音）、`<id>_ex.mp3`（第一条例句发音）。
+2026-12-08 之前的由 Edge TTS（ja-JP-NanamiNeural）生成；之后的新卡改用
+VOICEVOX:波音リツ 生成（只补缺失，老卡音频不变）。
 
 打包脚本 `build.py`（genanki）读取 `data/cards.json` + `media/` 生成 `dist/native-nihongo.apkg`。
 

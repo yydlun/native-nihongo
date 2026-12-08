@@ -27,11 +27,26 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install edge-tts
-        run: pip install edge-tts
+      # 2026-12-08 起新卡音频改用 VOICEVOX:波音リツ（只补缺失，老卡的
+      # Edge TTS 音频不动）。依赖体积大，用 actions/cache 缓存到 .vv-deps。
+      - name: Cache VOICEVOX deps
+        uses: actions/cache@v4
+        with:
+          path: .vv-deps
+          key: vv-deps-0.17.1
 
-      - name: Generate missing audio (Edge TTS)
-        run: python tools/generate_audio.py
+      - name: Setup VOICEVOX deps
+        run: |
+          pip install "https://github.com/VOICEVOX/voicevox_core/releases/download/0.17.1/voicevox_core-0.17.1-cp310-abi3-manylinux_2_34_x86_64.whl"
+          if [ ! -f .vv-deps/3.vvm ]; then
+            mkdir -p .vv-deps
+            curl -sL -o .vv-deps/3.vvm "https://github.com/VOICEVOX/voicevox_vvm/releases/download/0.17.1/3.vvm"
+            curl -sL "https://github.com/VOICEVOX/onnxruntime-builder/releases/download/voicevox_onnxruntime-1.17.3/voicevox_onnxruntime-linux-x64-1.17.3.tgz" | tar xz -C .vv-deps
+            curl -sL "https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz" | tar xz -C .vv-deps
+          fi
+
+      - name: Generate missing audio (VOICEVOX Ritsu)
+        run: python tools/generate_audio_vv.py
 
       - name: Commit generated audio back
         id: commit
