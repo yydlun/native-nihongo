@@ -45,6 +45,9 @@ jobs:
             curl -sL "https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz" | tar xz -C .vv-deps
           fi
 
+      - name: Install ffmpeg (wav -> mp3)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
       - name: Generate missing audio (VOICEVOX Ritsu)
         run: python tools/generate_audio_vv.py
 
